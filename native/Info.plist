@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>he</string>
+	<key>CFBundleExecutable</key>
+	<string>Ivrit</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.ivrit.rune</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Ivrit</string>
+	<key>CFBundleDisplayName</key>
+	<string>Ivrit — Hebrew, in context</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>10.14</string>
+	<!-- Required for UNUserNotificationCenter: a bundle identifier present at
+	     runtime gates every call in native/macos.m. -->
+	<key>LSUIElement</key>
+	<true/>
+	<!-- The app exposes its own icon-only floating dock; no extra Dock icon. -->
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSSupportsAutomaticTermination</key>
+	<false/>
+	<key>NSSupportsSuddenTermination</key>
+	<false/>
+</dict>
+</plist>

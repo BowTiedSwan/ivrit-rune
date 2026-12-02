@@ -1,0 +1,31 @@
+[package]
+name = "ivrit"
+version = "0.1.0"
+edition = "2024"
+description = "Hebrew in context — a local-first native learning companion"
+license = "MIT"
+
+[dependencies]
+rune = { path = "vendor/rune/crates/rune" }
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+rusqlite = { version = "0.38", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+cc = "1"
+
+[profile.dev]
+debug = 0
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+codegen-units = 16
+incremental = true
+
+[package.metadata.rune]
+repository = "https://github.com/anomalyco/rune"
+revision = "a7f276c3630f85a06a0230295da4d2bd172d8d3b"

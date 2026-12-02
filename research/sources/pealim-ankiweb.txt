@@ -1,0 +1,127 @@
+AnkiWeb 
+Decks
+Add
+Search
+Account
+Log Out
+ 0  0
+Contact Author Rate This
+Ultimate Hebrew (Pealim)
+70.93MB. 12918 audio & 0 images. Updated 2026-09-10.
+Description
+
+A complete Modern Hebrew course in one deck: 12,705 notes and 25,785 cards, every word with full nikkud, and 12,289 native audio recordings.
+
+WHAT IS INSIDE
+
+Four subdecks, interleaved so you get a mix from day one rather than one deck at a time.
+
+Vocabulary, 9,100 words, ordered by real-world frequency so the most useful words come first. Each word carries its root (shoresh), part of speech, English meaning, related words from the same root, a real example sentence from Hebrew literature, and audio.
+
+Verb conjugations, 68 paradigm verbs across 2,567 cards, covering all seven binyanim. Present, past, future, imperative and infinitive, in every person and gender.
+
+Noun plurals, 705 pairs, drilled in both directions, focused on the irregular ones that do not follow the rules.
+
+Confusables, 333 groups of words that are spelled identically once you drop the vowel marks. For example davar "thing" against diber "spoke", or sefer "book" against safar "counted" against sapar "barber". Written Hebrew usually omits nikkud, so these are a constant source of misreading.
+
+CARD TYPES
+
+Vocabulary generates up to three cards per word:
+
+Hebrew to English, for reading comprehension
+English to Hebrew, for production and writing recall
+Sentence cloze, where the word is blanked out of a real Hebrew sentence
+
+Where several words share one English meaning, a hint tells you which one is wanted.
+
+PLEASE READ THIS BEFORE YOU START: CARD ORDER
+
+This deck is ordered deliberately. Vocabulary runs from most to least frequent, and the four subdecks are interleaved in proportion to their size, so a run of 100 new cards is roughly 72 vocabulary, 20 conjugation, 6 plural and 3 confusable. You are never made to finish all 9,100 vocabulary cards before meeting your first verb.
+
+Anki will only follow that order if the deck preset's "New card gather order" is set to "Ascending position".
+
+Note that this is NOT the "Insertion order" setting, which only controls numbering as cards are added. If your preset is set to "Random cards", you will be shown rare and obscure vocabulary in your very first session.
+
+This download ships a preset named "Hebrew (pealim)" that is already set correctly. Keep "Import deck presets" enabled when you import and it applies by itself. It is added alongside your own presets and does not modify your Default.
+
+To set it by hand instead: Deck options, then Display Order, then New card gather order, then Ascending position.
+
+SUGGESTED PACE
+
+10 to 20 new cards a day. Because the vocabulary is frequency-ordered, early cards carry by far the most value per minute of study.
+
+The conjugation cards reinforce verbs you have already met in vocabulary. The cloze cards test whether you can recognise a word inside real Hebrew text, which is a different skill from recognising it on its own.
+
+SOURCES AND CREDITS
+
+Word data, conjugation tables and audio: pealim.com, a free Modern Hebrew dictionary
+Example sentences: nikkud'd Hebrew books, including the public-domain Project Ben-Yehuda corpus
+Frequency ranking: hermitdave/FrequencyWords, from a Hebrew subtitle corpus
+Verb list: Appendix 1 of Coffin and Bolozky, A Reference Grammar of Modern Hebrew, Cambridge University Press, 2005
+
+Built by an open pipeline. Source and build script: https://git.magnezi.org/nevo/hebrew_flash_cards
+
+Found a mistake? Email hebrew [at] magnezi [dot] org
+
+Sample (from 13333 notes)
+Word	לַחֲנֹק
+Root	ח.נ.ק
+PoS	פֹּעַל — פָּעַל
+Meaning	to choke, to strangle
+WordNoNikkud	לחנוק
+SharedRoots	חֶנֶקstrangulation, choking חַנָּקjavelin sand boa (snake) לְהֵחָנֵקto choke, to be strangled חֲנִיקָהchoking, strangling לְהַחְנִיקto asphyxiate, to choke, to strangle מַחֲנָקsuffocation
+Tags	שורש::חנק פעלים
+Audio	
+Example	אִמּוֹ כִּמְעַט חָנְקָה אוֹתוֹ, אֲבָל הִיא לֹא הִרְפְּתָה מִמֶּנּוּ
+Frequency	Rare #11896
+Image	
+Emoji	
+Prep	
+Hint	
+Plural	
+Gender	
+ClozeExample	אִמּוֹ כִּמְעַט _____ אוֹתוֹ, אֲבָל הִיא לֹא הִרְפְּתָה מִמֶּנּוּ (מנהרת הזמן 78)
+ClozeHint	to choke, to strangle (פֹּעַל — פָּעַל)
+Word	שְׁלִישִׁי
+Root	שׁ.ל.שׁ
+PoS	שֵׁם תֹּאַר
+Meaning	third
+WordNoNikkud	שלישי
+SharedRoots	שָׁלֹשׁthree לְשַׁלֵּשׁto triple שְׁלִישׁthird part שְׁלִישִׁיָּהtriad, triplet, threesome, triumvirate
+Tags	שורש::שׁלשׁ שם_תואר
+Audio	
+Example	רַעֲיוֹן אֶחָד הוֹלִיד רַעֲיוֹן נוֹסָף, וְהָרַעֲיוֹן הַשֵּׁנִי הוֹלִיד רַעֲיוֹן שְׁלִישִׁי
+Frequency	Intermediate #1790
+Image	
+Emoji	
+Prep	
+Hint	
+Plural	
+Gender	
+ClozeExample	רַעֲיוֹן אֶחָד הוֹלִיד רַעֲיוֹן נוֹסָף, וְהָרַעֲיוֹן הַשֵּׁנִי הוֹלִיד רַעֲיוֹן _____ (מנהרת הזמן 78)
+ClozeHint	third
+Infinitive	לְמַלֵּא
+ReferenceForm	מִלֵּא
+Pronoun	אֲנִי (זָכָר)
+Tense	בֶּעָתִיד
+ConjugatedForm	אֲמַלֵּא
+Root	מ.ל.א
+Binyan	פִּיעֵל
+Voice	
+Audio	
+Meaning	to fill; to fill out; to fulfil
+RelatedVocab	
+Prep	
+Download
+
+After the file is downloaded, double-click on it to open it in the desktop program.
+
+At this time, it is not possible to add shared decks directly to your AnkiWeb account - they need to be added from the desktop then synchronized to AnkiWeb.
+
+Contact Author
+
+Apps
+About
+Terms
+Privacy
+Ultimate Hebrew (Pealim) - AnkiWeb

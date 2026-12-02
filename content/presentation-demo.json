@@ -1,0 +1,25 @@
+{
+  "content": {
+    "lemma": "להופיע",
+    "definition": "להגיע למקום או להיראות בו פתאום",
+    "example": "על המסך הופיעה הודעה חדשה.",
+    "source_id": null,
+    "presentation": {
+      "surface": "הוֹפִיעָה",
+      "definition": "לְהַגִּיעַ לְמָקוֹם אוֹ לְהֵרָאוֹת בּוֹ פִּתְאוֹם",
+      "example": "עַל הַמָּסָךְ הוֹפִיעָה הוֹדָעָה חֲדָשָׁה.",
+      "grammar": {
+        "part_of_speech": "פֹּעַל",
+        "tense": "עָבָר",
+        "person": "גּוּף שְׁלִישִׁי",
+        "gender": "נְקֵבָה",
+        "number": "יָחִיד",
+        "infinitive": "לְהוֹפִיעַ",
+        "binyan": "הִפְעִיל",
+        "note": ""
+      }
+    }
+  },
+  "session_id": null,
+  "model": "openai/gpt-6-luna"
+}

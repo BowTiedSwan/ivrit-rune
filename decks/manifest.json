@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "hash_algorithm": "sha256",
+  "counts_scope": "Local package collection.anki2; media_entries counts entries in the package media map, not audio files.",
+  "pealim_release_asset_verification": "Both v0.30 asset hashes independently matched downloads from their listed release URLs.",
+  "decks": [
+    {
+      "file": "hebrew-gimel-473958092.apkg",
+      "source_url": "https://ankiweb.net/shared/info/473958092",
+      "role": "gimel_vocabulary",
+      "import_candidate": true,
+      "bytes": 189512,
+      "sha256": "79aa8da51f16b8ff24872ca81ca983edea83b6909fe7252d125fe8c208003140",
+      "notes": 1715,
+      "cards": 3430,
+      "media_entries": 0
+    },
+    {
+      "file": "hebrew-gimel-verbs-1065168474.apkg",
+      "source_url": "https://ankiweb.net/shared/info/1065168474",
+      "role": "gimel_verbs",
+      "import_candidate": true,
+      "bytes": 138595,
+      "sha256": "3e12e669468e563470544464167e9e21dc1ab02b34bb1a90c7f1a09b98253e89",
+      "notes": 1163,
+      "cards": 2326,
+      "media_entries": 0
+    },
+    {
+      "file": "hebrew-tatoeba-audio-2086474061.apkg",
+      "source_url": "https://ankiweb.net/shared/info/2086474061",
+      "role": "sentence_context_audio",
+      "import_candidate": true,
+      "bytes": 17246890,
+      "sha256": "a94f1467bdca52ed13d05f345b2732209e831ddc9020906bcc6a574464464a8b",
+      "notes": 1086,
+      "cards": 3258,
+      "media_entries": 1087
+    },
+    {
+      "file": "ultimate-hebrew-pealim-v0.30-complete-audio.apkg",
+      "source_url": "https://git.magnezi.org/nevo/hebrew_flash_cards/releases/download/v0.30/hebrew_complete_audio.apkg",
+      "role": "pealim_complete_audio",
+      "import_candidate": true,
+      "bytes": 47283548,
+      "sha256": "605505532645487d04367995de835a9aa3f55a886f7ce573fbfd7f718191a693",
+      "notes": 14607,
+      "cards": 28904,
+      "media_entries": 13714
+    },
+    {
+      "file": "ultimate-hebrew-pealim-v0.30-complete.apkg",
+      "source_url": "https://git.magnezi.org/nevo/hebrew_flash_cards/releases/download/v0.30/hebrew_complete.apkg",
+      "role": "pealim_complete_no_audio",
+      "import_candidate": false,
+      "bytes": 3226178,
+      "sha256": "bfe1f5891554ae88918f755a16acbaadb3aa30f6969776646d628b948cecaba8",
+      "notes": 14607,
+      "cards": 28904,
+      "media_entries": 2
+    }
+  ]
+}

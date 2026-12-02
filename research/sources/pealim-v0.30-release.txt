@@ -1,0 +1,90 @@
+Explore
+Help
+Sign in
+nevo
+/
+hebrew_flash_cards
+Watch
+1
+Star
+1
+Fork
+0
+Code
+Issues
+Pull requests
+Projects
+Releases
+21
+Packages
+Wiki
+Activity
+Actions
+21 releases
+21 tags
+RSS feed
+v0.30
+947175634c
+Compare
+v0.30 — Hebrew Flash Cards
+Stable
+
+ nevo released this  | 17 commits to master since this release
+
+Deck Variants
+File	Size
+hebrew_complete.apkg	3.1 MB
+hebrew_complete_audio.apkg	45.1 MB
+hebrew_confusables.apkg	0.2 MB
+hebrew_confusables_audio.apkg	1.5 MB
+hebrew_conjugations.apkg	0.3 MB
+hebrew_conjugations_audio.apkg	8.1 MB
+hebrew_gender.apkg	0.2 MB
+hebrew_gender_audio.apkg	5.4 MB
+hebrew_homonyms.apkg	0.2 MB
+hebrew_homonyms_audio.apkg	0.4 MB
+hebrew_plurals.apkg	0.4 MB
+hebrew_plurals_audio.apkg	11.1 MB
+hebrew_vocabulary.apkg	2.5 MB
+hebrew_vocabulary_audio.apkg	30.2 MB
+Downloads
+Source code (ZIP)
+0 downloads
+Source code (TAR.GZ)
+0 downloads
+hebrew_complete.apkg
+8 downloads ·  · 3.1 MiB
+hebrew_complete_audio.apkg
+14 downloads ·  · 45 MiB
+hebrew_confusables.apkg
+3 downloads ·  · 185 KiB
+hebrew_confusables_audio.apkg
+3 downloads ·  · 1.5 MiB
+hebrew_conjugations.apkg
+2 downloads ·  · 339 KiB
+hebrew_conjugations_audio.apkg
+2 downloads ·  · 8.1 MiB
+hebrew_gender.apkg
+2 downloads ·  · 251 KiB
+hebrew_gender_audio.apkg
+2 downloads ·  · 5.4 MiB
+hebrew_homonyms.apkg
+2 downloads ·  · 167 KiB
+hebrew_homonyms_audio.apkg
+2 downloads ·  · 445 KiB
+hebrew_plurals.apkg
+2 downloads ·  · 367 KiB
+hebrew_plurals_audio.apkg
+2 downloads ·  · 11 MiB
+hebrew_vocabulary.apkg
+2 downloads ·  · 2.5 MiB
+hebrew_vocabulary_audio.apkg
+3 downloads ·  · 30 MiB
+Powered by Forgejo
+Version: 15.0.11 Page:
+40ms
+Template:
+26ms
+English
+Licenses
+API

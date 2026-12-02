@@ -1,0 +1,151 @@
+Explore
+Help
+Sign in
+nevo
+/
+hebrew_flash_cards
+Watch
+1
+Star
+1
+Fork
+0
+Code
+Issues
+Pull requests
+Projects
+Releases
+21
+Packages
+Wiki
+Activity
+Actions
+Anki Flash Cards for Learning Hebrew Vocabulary and Conjugations!
+123
+commits
+1
+branch
+21
+tags
+157
+MiB
+master
+Find a file
+HTTPS
+Exact
+pealim
+c020901e1f
+feat(cloze-citations): add 4 of 7 confirmed Ben-Yehuda source titles ...
+	
+.claude	Sprint 11: unified JSON architecture + consolidated scraping pipeline	
+apkg_builder	feat(cloze-citations): add 4 of 7 confirmed Ben-Yehuda source titles	
+data	feat(preposition): sense-preserving prep parser + corpus-mined cloze candidates	
+docs/superpowers/specs	schema: add difficulty_score field + update spec with MIN_WORDS=3	
+pealim_detail_scrape	refactor: split pealim_detail_scrape.py into a package (1,593 → 14 modules)	
+scripts	feat(numbers): Nevo's review round — singular faces, commoner culture set, Pealim audio	
+tests	fix(epub-examples): NFC-normalize nikkud strings before index/sentence matching	
+.editorconfig	Sprint 9: cloze cards, plurals deck, project reorg, lint tooling	
+.gitignore	fix: pin the 741 build-time fallback GUIDs into words.json (Pealim #38)	
+ankiweb_client.py	feat(ankiweb): RPC client for reading and updating the shared-deck listing	
+card_preview.html	Sprint 16: collapsible card details + related words table	
+card_preview_conj.html	Sprint 16: collapsible card details + related words table	
+epub_examples.py	fix(epub-examples): NFC-normalize nikkud strings before index/sentence matching	
+flashcard.png	docs: current screenshot on the README	
+frequency_lookup.py	feat(frequency_lookup): add get_freq_data() for batch frequency access	
+helpers.py	Sprint 9: cloze cards, plurals deck, project reorg, lint tooling	
+image_fetch.py	fix: key image cache by unique identity, not de-nikkud'd consonants (Pealim #44)	
+nikkud_to_ktiv_male.py	v0.20 design spec + nikkud-to-ktiv-male converter	
+pealim_audio_download.py	fix: infinitive drill cards now carry audio (Pealim #49)	
+pealim_list_scrape.py	feat: confusables show ktiv male, emoji/prep stripping fully upstream	
+pyproject.toml	test: replay a real Anki import to check the served study order (Pealim #59)	
+README.md	Update README.md	
+release.py	feat(homonyms): split identical-nikkud groups into their own deck (Pealim #54)	
+requirements.txt	feat: add apkg builder, frequency, Ben Yehuda examples, conjugation deck	
+run.py	feat(homonyms): split identical-nikkud groups into their own deck (Pealim #54)	
+SCHEMA.yaml	Remove dead vetting artifacts: rejected_count and vetted_sentences.json	
+sentence_difficulty.py	feat: add sentence_difficulty module with 5-tier frequency scoring	
+validate_apkg.py	feat(homonyms): split identical-nikkud groups into their own deck (Pealim #54)	
+verbs_input.txt	Sprint 9: cloze cards, plurals deck, project reorg, lint tooling	
+README.md
+Hebrew Flash Cards
+
+A free Anki deck for learning Modern Hebrew. Every word has vowel marks and native audio, and you meet the most common words first.
+
+Download
+⬇ Download the deck
+
+hebrew_complete_audio.apkg — 44 MB, everything in one file, with audio on every word. Use this if you want a specific variant, or prefer installing from a file.
+
+Prefer something smaller, or only want one part of it? There is a 3 MB version without audio, and standalone vocabulary, verb, plural, gender, lookalike and homonym decks on the releases page. Audio is most of the size — without it you lose the pronunciation, not the cards.
+
+📱 Get it on AnkiWeb
+
+Ultimate Hebrew (Pealim) — the easiest path if you're on your phone. One tap installs it straight into the Anki app, no file to download and import by hand.
+
+AnkiWeb holds new versions for review before publishing them, so it can be out of date. The release in this repo is always the current and recommended version.
+
+Regardless, leave "Import deck presets" switched on during import — see How to use it below. That's the setting that keeps the card order intact, on AnkiWeb installs too.
+
+How to use it
+Install Anki. It is free on computer and Android, and paid on iPhone.
+Open the file you downloaded. Anki will import it.
+Leave "Import deck presets" switched on. That is what sets the card order.
+Start studying. Anki handles the rest.
+
+If you see strange, rare words on your first day, your deck options are shuffling the cards. Open the deck's options and set New card gather order to Ascending position. That is a different setting from "Insertion order", which does not affect what you are shown.
+
+What's in it
+Vocabulary — 9,087 words. Root, part of speech, related words, an example sentence from real Hebrew books, and audio.
+Verb conjugations — 68 verbs, 2,567 cards. All seven binyanim, every tense and person.
+Noun plurals — 1,762 cards. Both directions, weighted towards the irregular ones.
+Noun gender — 874 cards. Is it masculine or feminine? Half the deck is nouns whose ending points the wrong way.
+Lookalike words — 222 groups. Spelled the same once the vowel marks come off, but the vowels tell them apart — סֵפֶר "book" against סָפַר "counted" against סַפָּר "barber". The card asks what the difference is.
+Homonyms — 101 groups. Spelled the same even with the vowel marks, so there is no difference to spot — מִין is both "kind, type" and "heretic". Only context separates them, so the card says so up front instead of asking.
+
+They are mixed together in proportion to their size, so a run of 100 new cards is roughly 74 vocabulary, 12 plural, 9 conjugation, 4 gender, and 1 lookalike or homonym.
+
+The order is already worked out
+
+You do not need to plan a route through this deck. That is built in:
+
+Vocabulary runs by frequency, so the words you will actually hear come first.
+Verbs arrive three at a time, in a hand-picked teaching order that starts with the clearest patterns — לְדַבֵּר, לִשְׁמֹר, לִלְמֹד — and introduces each irregular family once, through its most common member. You finish one verb's forms before a fourth verb appears.
+The six decks are interleaved in proportion to their size, so you are never stuck on 9,087 vocabulary cards before meeting a verb.
+A deck preset ships with the download and sets Anki to follow that order.
+Suggested study strategy
+
+Take the combined deck and study it as it comes. Twenty new cards a day is Anki's default and a good pace — that works out to roughly fifteen vocabulary cards, a couple of plurals, a couple of conjugations, and now and then a gender or lookalike card.
+
+A few things worth knowing:
+
+Don't reorder or filter it. Sorting the deck yourself, or building a filtered deck over it, throws away the sequencing described above.
+Vocabulary asks you three different things, and they train different skills. Hebrew→English builds reading. English→Hebrew builds recall for speaking and writing. The fill-in-the-blank cards check whether you can spot the word inside a real sentence.
+Extra detail is tucked behind מידע נוסף on the card. It is collapsed on purpose — the root, binyan and gender are there when you are curious, not so that you feel quizzed on them.
+If it feels slow, raise the new-card limit rather than skipping ahead. The order only helps if you move through it.
+Updating later
+
+Download a newer file and import it the same way. Your progress is kept — nothing is reset, and cards you have already learned stay where they are.
+
+Where the material comes from
+pealim.com — a free Modern Hebrew dictionary. Words, conjugation tables and audio.
+Project Ben-Yehuda and other vowelled Hebrew books — the example sentences.
+hermitdave/FrequencyWords — a Hebrew subtitle corpus, used to order the vocabulary.
+Coffin & Bolozky, A Reference Grammar of Modern Hebrew (Cambridge University Press, 2005) — the verb list, from Appendix 1.
+Something wrong?
+
+Email hebrew [at] magnezi [dot] org. Wrong translation, missing audio, a conjugation that looks off — all welcome, and you do not need to know how to code to report one.
+
+For vocabulary specifically, the source is pealim.com and corrections are best suggested there. If you think another dictionary has it right and pealim does not, tell us and we can override it on our side.
+
+More detail
+Card types and fields — what each card shows, every field, and how look-alike meanings are told apart
+Deck variants — all twelve downloads and their sizes
+For developers — building the decks yourself, the scraping pipeline, the data files
+Powered by Forgejo
+Version: 15.0.11 Page:
+52ms
+Template:
+8ms
+English
+Licenses
+API

@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "he-0001",
+    "language": "he",
+    "lemma": "פח",
+    "forms": [
+      "פח",
+      "פחים",
+      "פחי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "כלי ששמים בו דברים שרוצים לזרוק.",
+    "example": "אני זורק את הקליפה לפח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0002",
+    "language": "he",
+    "lemma": "מפתח",
+    "forms": [
+      "מפתח",
+      "מפתחות",
+      "מפתחותי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "דבר קטן שפותח דלת או מנעול.",
+    "example": "שכחתי את המפתח בבית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0003",
+    "language": "he",
+    "lemma": "מטריה",
+    "forms": [
+      "מטריה",
+      "מטריות",
+      "מטריית"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "חפץ שנפתח מעל הראש כדי להגן מפני גשם או שמש.",
+    "example": "קח מטריה, יורד גשם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0004",
+    "language": "he",
+    "lemma": "מגירה",
+    "forms": [
+      "מגירה",
+      "מגירות",
+      "מגירת"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "תא בשולחן או בארון שמושכים החוצה כדי להכניס ולהוציא חפצים.",
+    "example": "המסמכים נמצאים במגירה העליונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0005",
+    "language": "he",
+    "lemma": "שכונה",
+    "forms": [
+      "שכונה",
+      "שכונות",
+      "שכונת",
+      "שכונתי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "אזור בעיר שבו גרים אנשים.",
+    "example": "אני גר בשכונה שקטה ליד הפארק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0006",
+    "language": "he",
+    "lemma": "מטלה",
+    "forms": [
+      "מטלה",
+      "מטלות",
+      "מטלת"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "עבודה קטנה שצריך לעשות, למשל בבית או בלימודים.",
+    "example": "יש לי מטלה חשובה עד מחר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0007",
+    "language": "he",
+    "lemma": "פגישה",
+    "forms": [
+      "פגישה",
+      "פגישות",
+      "פגישת",
+      "פגישתי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "זמן שבו אנשים נמצאים יחד כדי לדבר.",
+    "example": "יש לי פגישה עם הרופא בשתיים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0008",
+    "language": "he",
+    "lemma": "תור",
+    "forms": [
+      "תור",
+      "תורים",
+      "תורי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "מקום בסדר ההמתנה לקבלת שירות, או זמן שנקבע מראש לקבלת שירות.",
+    "example": "יש תור ארוך בקופה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0009",
+    "language": "he",
+    "lemma": "נעל",
+    "forms": [
+      "נעל",
+      "נעליים",
+      "נעלי"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "דבר שנועלים על הרגל.",
+    "example": "נעל אחת נשארה ליד הדלת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0010",
+    "language": "he",
+    "lemma": "שגרה",
+    "forms": [
+      "שגרה",
+      "שגרות",
+      "שגרת"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "דברים שאדם עושה באופן קבוע, בדרך כלל בכל יום.",
+    "example": "השגרה שלי מתחילה בקפה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0011",
+    "language": "he",
+    "lemma": "עומס",
+    "forms": [
+      "עומס",
+      "עומסים",
+      "עומסי"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "מצב שיש יותר מדי עבודה או דברים.",
+    "example": "יש עומס גדול בעבודה השבוע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0012",
+    "language": "he",
+    "lemma": "התנהלות",
+    "forms": [
+      "התנהלות",
+      "התנהלויות",
+      "התנהלותי"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "noun",
+    "definition": "הדרך שבה אנשים עושים דברים ומתנהגים.",
+    "example": "ההתנהלות של הצוות הייתה מסודרת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0013",
+    "language": "he",
+    "lemma": "מזוודה",
+    "forms": [
+      "מזוודה",
+      "מזוודות",
+      "מזוודת"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "תיק גדול שלוקחים לטיול.",
+    "example": "המזוודה שלי כבדה מדי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0014",
+    "language": "he",
+    "lemma": "דרכון",
+    "forms": [
+      "דרכון",
+      "דרכונים",
+      "דרכוני"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מסמך נסיעה רשמי שמזהה את בעליו ומשמש במעבר בין מדינות.",
+    "example": "צריך דרכון כדי לטוס לחוץ לארץ.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0015",
+    "language": "he",
+    "lemma": "כרטיס",
+    "forms": [
+      "כרטיס",
+      "כרטיסים",
+      "כרטיסי"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מסמך מודפס או דיגיטלי שמקנה זכות לנסיעה או לכניסה לאירוע.",
+    "example": "קניתי כרטיס לסרט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0016",
+    "language": "he",
+    "lemma": "נסיעה",
+    "forms": [
+      "נסיעה",
+      "נסיעות",
+      "נסיעת"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מעבר ממקום אחד למקום אחר, בדרך כלל ברכב או ברכבת.",
+    "example": "הנסיעה לתל אביב אורכת שעה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0017",
+    "language": "he",
+    "lemma": "מלון",
+    "forms": [
+      "מלון",
+      "מלונות"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מקום שבו ישנים כשמטיילים.",
+    "example": "ישנו במלון ליד הים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0018",
+    "language": "he",
+    "lemma": "טיסה",
+    "forms": [
+      "טיסה",
+      "טיסות",
+      "טיסת"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "נסיעה באוויר במטוס.",
+    "example": "הטיסה שלנו יוצאת בערב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0019",
+    "language": "he",
+    "lemma": "תחנה",
+    "forms": [
+      "תחנה",
+      "תחנות",
+      "תחנת"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מקום שבו אוטובוס או רכבת עוצרים.",
+    "example": "אני יורד בתחנה הבאה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0020",
+    "language": "he",
+    "lemma": "גבול",
+    "forms": [
+      "גבול",
+      "גבולות",
+      "גבולי"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "קו שמפריד בין מקומות, או כלל שמגדיר מה מותר ומה מקובל.",
+    "example": "עברנו את הגבול בבוקר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0021",
+    "language": "he",
+    "lemma": "עיכוב",
+    "forms": [
+      "עיכוב",
+      "עיכובים",
+      "עיכובי"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "מצב שבו משהו קורה מאוחר ממה שצריך.",
+    "example": "יש עיכוב של עשרים דקות ברכבת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0022",
+    "language": "he",
+    "lemma": "כיוון",
+    "forms": [
+      "כיוון",
+      "כיוונים",
+      "כיווני"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "הצד שאליו הולכים או נוסעים.",
+    "example": "לא הבנתי לאיזה כיוון ללכת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0023",
+    "language": "he",
+    "lemma": "המראה",
+    "forms": [
+      "המראה",
+      "המראות",
+      "המראת"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "noun",
+    "definition": "הרגע שבו מטוס עוזב את הקרקע.",
+    "example": "ההמראה הייתה חלקה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0024",
+    "language": "he",
+    "lemma": "להמריא",
+    "forms": [
+      "להמריא",
+      "ממריא",
+      "ממריאה",
+      "ממריאים",
+      "המראתי",
+      "ימריא"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "verb",
+    "definition": "לעלות לאוויר, כמו מטוס.",
+    "example": "המטוס עומד להמריא.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0025",
+    "language": "he",
+    "lemma": "חברות",
+    "forms": [
+      "חברות",
+      "חברויות"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "קשר טוב בין אנשים שאוהבים לבלות יחד.",
+    "example": "החברות בינינו חזקה כבר שנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0026",
+    "language": "he",
+    "lemma": "קשר",
+    "forms": [
+      "קשר",
+      "קשרים",
+      "קשרי"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "משהו שמחבר בין אנשים או דברים.",
+    "example": "יש ביניהם קשר חזק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0027",
+    "language": "he",
+    "lemma": "מריבה",
+    "forms": [
+      "מריבה",
+      "מריבות",
+      "מריבת"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "שיחה כועסת בין אנשים שלא מסכימים.",
+    "example": "הייתה מריבה קטנה ואז הם השלימו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0028",
+    "language": "he",
+    "lemma": "סליחה",
+    "forms": [
+      "סליחה",
+      "סליחות",
+      "סליחתי"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "מילה או בקשה שלא יכעסו עליך.",
+    "example": "ביקשתי סליחה על האיחור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0029",
+    "language": "he",
+    "lemma": "אמון",
+    "forms": [
+      "אמון"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "תחושה שאפשר לסמוך על מישהו.",
+    "example": "בלי אמון קשה לבנות קשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0030",
+    "language": "he",
+    "lemma": "קנאה",
+    "forms": [
+      "קנאה"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "רגש לא נעים כשרוצים את מה שיש למישהו אחר.",
+    "example": "הוא הרגיש קנאה כשחברו הצליח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0031",
+    "language": "he",
+    "lemma": "תמיכה",
+    "forms": [
+      "תמיכה",
+      "תמיכות",
+      "תמיכתי"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "עזרה למישהו כשקשה לו.",
+    "example": "הוא נתן לי תמיכה בזמן המבחן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0032",
+    "language": "he",
+    "lemma": "הבטחה",
+    "forms": [
+      "הבטחה",
+      "הבטחות",
+      "הבטחתי"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "מילים שאומרות שאתה תעשה משהו.",
+    "example": "הוא קיים את ההבטחה שלו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0033",
+    "language": "he",
+    "lemma": "כבוד",
+    "forms": [
+      "כבוד"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "יחס שמכיר בערכו של אדם ומתחשב ברגשותיו ובזכויותיו.",
+    "example": "צריך לנהוג בכבוד בזקנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0034",
+    "language": "he",
+    "lemma": "לסמוך",
+    "forms": [
+      "לסמוך",
+      "סומך",
+      "סומכת",
+      "סומכים",
+      "סמכתי",
+      "יסמוך"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "verb",
+    "definition": "להאמין שמישהו יעשה מה שהוא אמר.",
+    "example": "אני סומך עליך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0035",
+    "language": "he",
+    "lemma": "פיוס",
+    "forms": [
+      "פיוס",
+      "פיוסים",
+      "פיוסי"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "סוף של ריב, כשאנשים חוזרים להיות ביחסים טובים.",
+    "example": "אחרי שנה הם הגיעו לפיוס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0036",
+    "language": "he",
+    "lemma": "געגוע",
+    "forms": [
+      "געגוע",
+      "געגועים",
+      "געגועי"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "noun",
+    "definition": "רגש חזק של רצון לראות מישהו שרחוק.",
+    "example": "יש לי געגועים למשפחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0037",
+    "language": "he",
+    "lemma": "משפחה",
+    "forms": [
+      "משפחה",
+      "משפחות",
+      "משפחת",
+      "משפחתי"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "אנשים הקשורים זה לזה בקשרי הורות, זוגיות או קרבה אחרת.",
+    "example": "המשפחה שלנו נפגשת בכל שישי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0038",
+    "language": "he",
+    "lemma": "הורים",
+    "forms": [
+      "הורים",
+      "הורי",
+      "הוריו"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "האבא והאמא של אדם.",
+    "example": "ההורים שלי גרים בחיפה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0039",
+    "language": "he",
+    "lemma": "אחים",
+    "forms": [
+      "אחים",
+      "אחיות",
+      "אחי"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "ילדים של אותם הורים.",
+    "example": "יש לי שני אחים ואחות אחת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0040",
+    "language": "he",
+    "lemma": "סבתא",
+    "forms": [
+      "סבתא",
+      "סבתות",
+      "סבתי"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "האמא של אבא או של אמא.",
+    "example": "סבתא שלי אופה עוגה טעימה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0041",
+    "language": "he",
+    "lemma": "דוד",
+    "forms": [
+      "דוד",
+      "דודים",
+      "דודה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "אח של אחד ההורים, או בן הזוג של דודה.",
+    "example": "הדוד שלי גר ליד הים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0042",
+    "language": "he",
+    "lemma": "אחיין",
+    "forms": [
+      "אחיין",
+      "אחיינים",
+      "אחיינית"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "הבן של אח או של אחות.",
+    "example": "האחיין שלי התחיל ללמוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0043",
+    "language": "he",
+    "lemma": "נכד",
+    "forms": [
+      "נכד",
+      "נכדים",
+      "נכדה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "הבן של הבן או של הבת.",
+    "example": "הסבא שיחק עם הנכד שלו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0044",
+    "language": "he",
+    "lemma": "חתונה",
+    "forms": [
+      "חתונה",
+      "חתונות",
+      "חתונת"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "אירוע שבו שני אנשים מתחתנים.",
+    "example": "החתונה תהיה בחצר הגן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0045",
+    "language": "he",
+    "lemma": "טיפול",
+    "forms": [
+      "טיפול",
+      "טיפולים",
+      "טיפולי"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "מה שעושים כדי לעזור למישהו להרגיש טוב יותר.",
+    "example": "היא נותנת טיפול טוב לילדים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0046",
+    "language": "he",
+    "lemma": "אחריות",
+    "forms": [
+      "אחריות"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "חובה לדאוג לדבר ולטפל בו; בקניית מוצר, גם התחייבות לטפל בתקלות לפי תנאים שנקבעו.",
+    "example": "יש לי אחריות על הכלב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0047",
+    "language": "he",
+    "lemma": "גירושין",
+    "forms": [
+      "גירושין",
+      "גירושי"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "סוף של נישואין.",
+    "example": "הגירושין היו קשים לילדים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0048",
+    "language": "he",
+    "lemma": "לגדל",
+    "forms": [
+      "לגדל",
+      "מגדל",
+      "מגדלת",
+      "מגדלים",
+      "גידלתי",
+      "יגדל"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "verb",
+    "definition": "לטפל בילד או בבעל חיים ולעזור לו לגדול.",
+    "example": "הם מגדלים שני כלבים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0049",
+    "language": "he",
+    "lemma": "ירושה",
+    "forms": [
+      "ירושה",
+      "ירושות",
+      "ירושת"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "noun",
+    "definition": "כסף ודברים שאדם מקבל ממישהו אחרי מותו.",
+    "example": "הוא קיבל ירושה מסבתו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0050",
+    "language": "he",
+    "lemma": "תפילה",
+    "forms": [
+      "תפילה",
+      "תפילות",
+      "תפילת"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "מילים שאומרים לאל.",
+    "example": "התפילה בבית הכנסת מתחילה בשבע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0051",
+    "language": "he",
+    "lemma": "חג",
+    "forms": [
+      "חג",
+      "חגים",
+      "חגי"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "יום מיוחד שבו חוגגים משהו.",
+    "example": "אנחנו חוגגים את החג עם המשפחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0052",
+    "language": "he",
+    "lemma": "שבת",
+    "forms": [
+      "שבת",
+      "שבתות"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "יום המנוחה היהודי, שמתחיל ביום שישי בערב.",
+    "example": "אנחנו מדליקים נרות לפני כניסת השבת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0053",
+    "language": "he",
+    "lemma": "בית כנסת",
+    "forms": [
+      "בית כנסת",
+      "בתי כנסת",
+      "בית הכנסת"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "מקום שבו אנשים מתפללים יחד.",
+    "example": "הם הולכים לבית כנסת בשבת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0054",
+    "language": "he",
+    "lemma": "ברכה",
+    "forms": [
+      "ברכה",
+      "ברכות",
+      "ברכת"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "מילים שמאחלים בהן טוב למישהו; במסורת גם מילים שאומרים לאל.",
+    "example": "הברכה שלו הייתה קצרה וחמה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0055",
+    "language": "he",
+    "lemma": "מניין",
+    "forms": [
+      "מניין",
+      "מניינים"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "קבוצה של עשרה אנשים הנדרשת לתפילות מסוימות; בקהילות שונות יש כללים שונים למי מצטרף למניין.",
+    "example": "צריך מניין כדי להגיד קדיש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0056",
+    "language": "he",
+    "lemma": "כשרות",
+    "forms": [
+      "כשרות"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "כללים במסורת היהודית הנוגעים למזון ולהכנתו.",
+    "example": "המטבח הזה שומר על כשרות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0057",
+    "language": "he",
+    "lemma": "מנהג",
+    "forms": [
+      "מנהג",
+      "מנהגים",
+      "מנהגי"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "דרך פעולה שאדם או קבוצה רגילים לקיים.",
+    "example": "זה מנהג ותיק במשפחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0058",
+    "language": "he",
+    "lemma": "טקס",
+    "forms": [
+      "טקס",
+      "טקסים",
+      "טקסי"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "סדר של פעולות באירוע חשוב.",
+    "example": "הטקס התחיל בשמונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0059",
+    "language": "he",
+    "lemma": "מצווה",
+    "forms": [
+      "מצווה",
+      "מצוות",
+      "מצוותי"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "דבר שהדת אומרת שצריך לעשות.",
+    "example": "לבקר חולה זו מצווה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0060",
+    "language": "he",
+    "lemma": "צדקה",
+    "forms": [
+      "צדקה"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "כסף שנותנים לאנשים שצריכים.",
+    "example": "הוא נותן צדקה כל שבוע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0061",
+    "language": "he",
+    "lemma": "לשמור",
+    "forms": [
+      "לשמור",
+      "שומר",
+      "שומרת",
+      "שומרים",
+      "שמרתי",
+      "ישמור"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "verb",
+    "definition": "לעשות את מה שהדת אומרת, במיוחד בשבת ובאוכל.",
+    "example": "הם שומרים שבת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0062",
+    "language": "he",
+    "lemma": "קדושה",
+    "forms": [
+      "קדושה"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "noun",
+    "definition": "תחושה שדבר קשור לאל וראוי לכבוד.",
+    "example": "יש תחושת קדושה במקום הזה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0063",
+    "language": "he",
+    "lemma": "אימון",
+    "forms": [
+      "אימון",
+      "אימונים",
+      "אימוני"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "תרגול שחוזרים עליו כדי לשפר יכולת, למשל בספורט.",
+    "example": "יש לנו אימון כל יום שני.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0064",
+    "language": "he",
+    "lemma": "קבוצה",
+    "forms": [
+      "קבוצה",
+      "קבוצות",
+      "קבוצת"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "אנשים שמשחקים או עובדים יחד.",
+    "example": "הקבוצה שלנו ניצחה במשחק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0065",
+    "language": "he",
+    "lemma": "משחק",
+    "forms": [
+      "משחק",
+      "משחקים",
+      "משחקי"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "פעילות עם חוקים שנעשית בשביל כיף או תחרות.",
+    "example": "המשחק מתחיל בשמונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0066",
+    "language": "he",
+    "lemma": "שופט",
+    "forms": [
+      "שופט",
+      "שופטים",
+      "שופטת"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "אדם שמפקח על משחק ומחליט אם המשתתפים פעלו לפי הכללים.",
+    "example": "השופט שרק לעצור את המשחק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0067",
+    "language": "he",
+    "lemma": "ניצחון",
+    "forms": [
+      "ניצחון",
+      "ניצחונות",
+      "ניצחוני"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "הצלחה בתחרות מול יריב לפי כללי התחרות.",
+    "example": "הניצחון היה גדול ומפתיע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0068",
+    "language": "he",
+    "lemma": "מאמן",
+    "forms": [
+      "מאמן",
+      "מאמנים",
+      "מאמנת"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "אדם שמלמד ספורטאים ומכין אותם.",
+    "example": "המאמן דיבר עם השחקנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0069",
+    "language": "he",
+    "lemma": "להתאמן",
+    "forms": [
+      "להתאמן",
+      "מתאמן",
+      "מתאמנת",
+      "מתאמנים",
+      "התאמנתי",
+      "יתאמן"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "verb",
+    "definition": "לתרגל באופן חוזר כדי לשפר יכולת או כושר.",
+    "example": "אני מתאמן שלוש פעמים בשבוע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0070",
+    "language": "he",
+    "lemma": "הפסד",
+    "forms": [
+      "הפסד",
+      "הפסדים",
+      "הפסדי"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "תוצאה שבה יריב מצליח יותר לפי כללי התחרות.",
+    "example": "ההפסד לימד אותנו מה לשפר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0071",
+    "language": "he",
+    "lemma": "אליפות",
+    "forms": [
+      "אליפות",
+      "אליפויות"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "תחרות גדולה שמוצאים בה את הטוב ביותר.",
+    "example": "האליפות תתקיים בחודש מאי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0072",
+    "language": "he",
+    "lemma": "פציעה",
+    "forms": [
+      "פציעה",
+      "פציעות",
+      "פציעת"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "נזק בגוף, למשל אחרי נפילה.",
+    "example": "הוא לא שיחק בגלל פציעה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0073",
+    "language": "he",
+    "lemma": "הגנה",
+    "forms": [
+      "הגנה",
+      "הגנות",
+      "הגנת"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "פעולה שמונעת מהיריבה להבקיע.",
+    "example": "ההגנה שלנו הייתה חזקה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0074",
+    "language": "he",
+    "lemma": "התקפה",
+    "forms": [
+      "התקפה",
+      "התקפות",
+      "התקפת"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "noun",
+    "definition": "פעולה של קבוצה שמנסה להבקיע.",
+    "example": "ההתקפה הגיעה לשער.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0075",
+    "language": "he",
+    "lemma": "מחשב",
+    "forms": [
+      "מחשב",
+      "מחשבים",
+      "מחשבי"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "מכשיר שעושה חישובים ושומר מידע.",
+    "example": "אני עובד על המחשב כל יום.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0076",
+    "language": "he",
+    "lemma": "סיסמה",
+    "forms": [
+      "סיסמה",
+      "סיסמאות",
+      "סיסמת"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "צירוף סודי של סימנים המשמש להזדהות ולהגנה על גישה לחשבון או למכשיר.",
+    "example": "שכחתי את הסיסמה שלי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0077",
+    "language": "he",
+    "lemma": "קובץ",
+    "forms": [
+      "קובץ",
+      "קבצים",
+      "קובצי"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "מידע ששמור במחשב, כמו תמונה או מסמך.",
+    "example": "שלחתי לך קובץ עם התמונות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0078",
+    "language": "he",
+    "lemma": "חיבור",
+    "forms": [
+      "חיבור",
+      "חיבורים",
+      "חיבורי"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "מצב שבו אפשר להגיע לאינטרנט או לדבר עם מכשיר אחר.",
+    "example": "אין חיבור לאינטרנט במרתף.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0079",
+    "language": "he",
+    "lemma": "רשת",
+    "forms": [
+      "רשת",
+      "רשתות"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "מערכת שמחברת בין מחשבים או אנשים.",
+    "example": "הרשת בבית עובדת לאט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0080",
+    "language": "he",
+    "lemma": "עדכון",
+    "forms": [
+      "עדכון",
+      "עדכונים",
+      "עדכוני"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "גרסה חדשה של תוכנה או מידע.",
+    "example": "הטלפון ביקש עדכון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0081",
+    "language": "he",
+    "lemma": "יישום",
+    "forms": [
+      "יישום",
+      "יישומים",
+      "יישומי"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "תוכנה שמאפשרת לבצע פעולות מסוימות במחשב או בטלפון.",
+    "example": "הורדתי יישום חדש לניווט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0082",
+    "language": "he",
+    "lemma": "תוכנה",
+    "forms": [
+      "תוכנה",
+      "תוכנות",
+      "תוכנת"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "מערכת של הוראות שמפעילה מחשב.",
+    "example": "התוכנה הזאת עוזרת לי לכתוב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0083",
+    "language": "he",
+    "lemma": "עדכני",
+    "forms": [
+      "עדכני",
+      "עדכנית",
+      "עדכניים",
+      "עדכניות"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "adjective",
+    "definition": "משהו שיש בו את המידע החדש ביותר.",
+    "example": "המידע באתר עדכני.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0084",
+    "language": "he",
+    "lemma": "גיבוי",
+    "forms": [
+      "גיבוי",
+      "גיבויים"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "עותק נוסף של מידע, כדי שלא יאבד.",
+    "example": "עשיתי גיבוי לתמונות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0085",
+    "language": "he",
+    "lemma": "אבטחה",
+    "forms": [
+      "אבטחה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "פעולות להגנה על מידע ומערכות מפני גישה לא מורשית, פגיעה או אובדן.",
+    "example": "החברה משקיעה באבטחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0086",
+    "language": "he",
+    "lemma": "רכיב",
+    "forms": [
+      "רכיב",
+      "רכיבים",
+      "רכיבי"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "חלק קטן של מכשיר או מערכת.",
+    "example": "הרכיב הזה חסר במחשב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0087",
+    "language": "he",
+    "lemma": "סריקה",
+    "forms": [
+      "סריקה",
+      "סריקות",
+      "סריקת"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "noun",
+    "definition": "פעולה שבה מכשיר קורא מסמך או תמונה.",
+    "example": "הסריקה של המסמך לקחה דקה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0088",
+    "language": "he",
+    "lemma": "ראיון",
+    "forms": [
+      "ראיון",
+      "ראיונות"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "שיחה שבה שואלים אדם שאלות.",
+    "example": "היה לי ראיון עבודה אתמול.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0089",
+    "language": "he",
+    "lemma": "שכר",
+    "forms": [
+      "שכר"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "כסף שמקבלים תמורת עבודה.",
+    "example": "השכר עולה כל שנה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0090",
+    "language": "he",
+    "lemma": "עובד",
+    "forms": [
+      "עובד",
+      "עובדים",
+      "עובדת"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "אדם שעושה עבודה בשביל מישהו אחר.",
+    "example": "העובד קיבל יום חופש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0091",
+    "language": "he",
+    "lemma": "תפקיד",
+    "forms": [
+      "תפקיד",
+      "תפקידים",
+      "תפקידי"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "מה שאדם עושה בעבודה או בקבוצה.",
+    "example": "התפקיד שלו הוא לבדוק את הנתונים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0092",
+    "language": "he",
+    "lemma": "חוזה",
+    "forms": [
+      "חוזה",
+      "חוזים"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "מסמך שמתאר הסכם בין אנשים.",
+    "example": "חתמתי על חוזה לשנה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0093",
+    "language": "he",
+    "lemma": "משרה",
+    "forms": [
+      "משרה",
+      "משרות",
+      "משרת"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "עבודה קבועה עם תפקיד מסוים.",
+    "example": "היא מחפשת משרה חדשה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0094",
+    "language": "he",
+    "lemma": "מעסיק",
+    "forms": [
+      "מעסיק",
+      "מעסיקים",
+      "מעסיקה"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "אדם או חברה שנותנים עבודה.",
+    "example": "המעסיק אישר את הבקשה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0095",
+    "language": "he",
+    "lemma": "קידום",
+    "forms": [
+      "קידום",
+      "קידומים",
+      "קידומי"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "מעבר לתפקיד גבוה יותר בעבודה.",
+    "example": "הוא קיבל קידום אחרי שנה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0096",
+    "language": "he",
+    "lemma": "מועד",
+    "forms": [
+      "מועד",
+      "מועדים",
+      "מועדי"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "זמן שנקבע לדבר מסוים.",
+    "example": "המועד להגשה הוא יום ראשון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0097",
+    "language": "he",
+    "lemma": "שותף",
+    "forms": [
+      "שותף",
+      "שותפים",
+      "שותפה"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "אדם שעובד או עושה משהו יחד עם אחר.",
+    "example": "השותף שלי בפרויקט חולה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0098",
+    "language": "he",
+    "lemma": "יעילות",
+    "forms": [
+      "יעילות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "יכולת להשיג תוצאה טובה בלי לבזבז זמן או מאמץ.",
+    "example": "היעילות של הצוות עלתה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0099",
+    "language": "he",
+    "lemma": "שקיפות",
+    "forms": [
+      "שקיפות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "מצב שבו מידע חשוב גלוי לכולם.",
+    "example": "הם דורשים שקיפות בנושא הכספים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-0100",
+    "language": "he",
+    "lemma": "התפטרות",
+    "forms": [
+      "התפטרות",
+      "התפטרויות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "noun",
+    "definition": "עזיבה של עבודה כשהעובד מחליט ללכת.",
+    "example": "הוא הודיע על התפטרות.",
+    "source": "original-ai-draft"
+  }
+]

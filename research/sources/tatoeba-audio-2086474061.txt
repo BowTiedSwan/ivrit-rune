@@ -1,0 +1,86 @@
+AnkiWeb 
+Decks
+Add
+Search
+Account
+Log Out
+ 2  0
+Rate This
+All Hebrew (עברית) sentences with audio from Tatoeba
+16.45MB. 1086 audio & 0 images. Updated 2019-12-29.
+The author has shared 19 other item(s).
+Description
+This deck contains all of the Hebrew sentences from Tatoeba that have an audio recording, along with translations into several languages (see below). They are arranged according to difficulty using MorphMan.
+
+Clicking on a word will launch a browser showing its entry on Morfix.
+
+If you are interested in the technical side of generating the deck or wish to obtain similar decks for other languages, read this page.
+
+If you find this deck helpful please consider leaving a positive feedback here on AnkiWeb (using the ‘Rate This’ button, which will appear if you are logged in). This will help others find the deck, as it will appear higher in the search results. Thanks! 🙂
+Sample (from 1086 notes)
+sentence_id	1990097
+heb	אני מאחל לך הרבה מזל.
+audio	
+tags	
+eng	I wish you the best of luck.
+epo	
+pol	
+rus	
+fra	
+MorphMan_FocusMorph	
+MorphMan_Index	50965
+MorphMan_Unmatures	הרבה, מאחל, מזל, אני, לך
+MorphMan_UnmatureMorphCount	5
+MorphMan_Unknowns	הרבה, מאחל, מזל, אני, לך
+MorphMan_UnknownMorphCount	5
+MorphMan_UnknownFreq	34
+Tags	mm_notReady
+sentence_id	2060900
+heb	יש לי הרבה מה לעשות היום.
+audio	
+tags	
+eng	I have a lot to do today.
+epo	
+pol	
+rus	
+fra	
+MorphMan_FocusMorph	
+MorphMan_Index	60964
+MorphMan_Unmatures	הרבה, היום, יש, לי, לעשות, מה
+MorphMan_UnmatureMorphCount	6
+MorphMan_Unknowns	הרבה, היום, יש, לי, לעשות, מה
+MorphMan_UnknownMorphCount	6
+MorphMan_UnknownFreq	35
+Tags	mm_notReady
+sentence_id	568178
+heb	אולם הקולנוע היה מלא אנשים.
+audio	
+tags	
+eng	The movie theater was filled with people.
+epo	
+pol	
+rus	
+fra	
+MorphMan_FocusMorph	
+MorphMan_Index	50993
+MorphMan_Unmatures	הקולנוע, היה, מלא, אנשים, אולם
+MorphMan_UnmatureMorphCount	5
+MorphMan_Unknowns	הקולנוע, היה, מלא, אנשים, אולם
+MorphMan_UnknownMorphCount	5
+MorphMan_UnknownFreq	6
+Tags	mm_notReady
+Download
+
+After the file is downloaded, double-click on it to open it in the desktop program.
+
+At this time, it is not possible to add shared decks directly to your AnkiWeb account - they need to be added from the desktop then synchronized to AnkiWeb.
+
+Reviews
+ on 2022-07-05
+I have been using it for a few months now. It has been of a great help to repeat sentences out loud and I also have learnt a lot of vocabulary from it. Thank you very much! (Y)
+ on 2021-10-01
+Good source of Hebrew sentences. Incremental difficulty
+Apps
+About
+Terms
+Privacy

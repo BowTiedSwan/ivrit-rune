@@ -1,0 +1,61 @@
+AnkiWeb 
+Decks
+Add
+Search
+Account
+Log Out
+ 5  1
+Rate This
+Anno's Hebrew Tatoeba Sentence Deck (with audio)
+21.53MB. 941 audio & 0 images. Updated 2013-08-08.
+The author has shared 5 other item(s).
+Description
+This deck is at the moment a work in progress. I have recorded a lot of the audio. Now I am segmenting the audio and inputting it into the deck. I'll continue to record the rest of the audio as well. If you would like to help in the segmenting or recording work, shoot me an email.
+
+I've taken the original collection of Hebrew sentences with the English translations from  Many Things Anki page . 
+
+My blog is Acquiring Hebrew
+
+Questions/Comments: hanguageohakseng AT gmail DOT com
+Sample (from 32479 notes)
+Front	לו הייתי עשיר, הייתי קונה חווילה על החוף.
+Meaning	If only I were rich, I would buy a villa on the seashore.
+Transliteration	
+Sound	
+Tags	
+Front	היו לנו אורחים אתמול.
+Meaning	We had some visitors yesterday.
+Transliteration	
+Sound	
+Tags	
+Front	אני מסכים לתוכנית הזאת.
+Meaning	I agree to this plan.
+Transliteration	
+Sound	
+Tags	
+Download
+
+After the file is downloaded, double-click on it to open it in the desktop program.
+
+At this time, it is not possible to add shared decks directly to your AnkiWeb account - they need to be added from the desktop then synchronized to AnkiWeb.
+
+Reviews
+ on 2025-07-19
+Better resource to learn.
+ on 2021-02-17
+Generally useful deck. One very annoying thing is that there are many cards that mean the same thing but differ in conjugation (לך מפה, לכי מפה). They're both translated as "Get out of here" but don't indicate that the first is make, present tense, singular, imperative while the second is female, present tense, singular, imperative. How is a user supposed to understand how the two cards differ if they have an identical translation and no other commentary?
+ on 2015-10-28
+Good idea, poor execution.
+It is a good idea to take sentences from the Tatoeba corpus. Unfortunately, this deck appears to only teach the masculine forms of sentences, and in fact, when I look the sentences up, there is often not even a feminine version of the sentence in the corpus, despite it needing them in many cases. Since gendered forms can be highly irregular or at least complicated for a novice speaker, this ultimately is not useful for women at all... and, in fact, if a woman is brand-new to Hebrew, might end up teaching them to speak in a way that will raise some eyebrows unintentionally!
+ on 2015-06-21
+The last commenter is wrong
+The word חווילה does exists in Hebrew, although it's not very common. 
+It's a word you would likely come across in newspapers or books rather than a conversation.
+ on 2015-04-01
+Hebrew Speaker.
+As a Hebrew Native, I see a problem with one of you sentence examples:
+A villa in Hebrew, is written ווילה, and not חווילה. If you know the language you can understand it refers to Villa and not a new word (There's no such a word either). But people who learn the language might be confused.
+Apps
+About
+Terms
+Privacy

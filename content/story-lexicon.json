@@ -1,0 +1,4658 @@
+[
+  {
+    "id": "he-daily-life-01-target-1",
+    "language": "he",
+    "lemma": "להספיק",
+    "forms": [
+      "להספיק"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "לעשות משהו לפני שהזמן נגמר.",
+    "example": "אני רוצה להספיק להגיע לחנות לפני שהיא נסגרת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-01-target-2",
+    "language": "he",
+    "lemma": "דוכן",
+    "forms": [
+      "דוכן"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מקום קטן שבו מוכרים דברים, למשל בשוק.",
+    "example": "קניתי לחם בדוכן ליד הכניסה לשוק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-01-target-3",
+    "language": "he",
+    "lemma": "תור",
+    "forms": [
+      "תור"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מקום בסדר ההמתנה לקבלת שירות, או זמן שנקבע מראש לקבלת שירות.",
+    "example": "קבעתי תור לרופא, ובמרפאה חיכיתי עד שהגיע תורי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-01-target-4",
+    "language": "he",
+    "lemma": "להתלבט",
+    "forms": [
+      "להתלבט",
+      "התלבטה"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "חשבה איזו אפשרות לבחור כי לא הייתה בטוחה.",
+    "example": "דנה התלבטה אם לצאת או להישאר בבית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-01-target-5",
+    "language": "he",
+    "lemma": "עודף",
+    "forms": [
+      "עודף",
+      "העודף"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "כסף שמקבלים בחזרה כשמשלמים יותר מהמחיר.",
+    "example": "שילמתי עשרים שקלים וקיבלתי את העודף.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-02-target-1",
+    "language": "he",
+    "lemma": "מתווך",
+    "forms": [
+      "מתווך"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "אדם שעוזר למצוא דירה ולקשר בין בעל הדירה למי שרוצה לגור בה.",
+    "example": "המתווך הראה לנו שתי דירות ברחוב הזה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-02-target-2",
+    "language": "he",
+    "lemma": "חוזה",
+    "forms": [
+      "חוזה",
+      "החוזה"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מסמך שבו כתוב מה כל צד מסכים לעשות.",
+    "example": "קראנו את החוזה לפני שחתמנו עליו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-02-target-3",
+    "language": "he",
+    "lemma": "סעיף",
+    "forms": [
+      "סעיף",
+      "הסעיף"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "חלק קטן במסמך שעוסק בעניין אחד.",
+    "example": "בסעיף הזה כתוב מתי צריך לשלם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-02-target-4",
+    "language": "he",
+    "lemma": "פיקדון",
+    "forms": [
+      "פיקדון",
+      "הפיקדון"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "כסף שנותנים למישהו כדי לשמור, ואפשר לקבל בחזרה לפי ההסכם.",
+    "example": "בעל הדירה החזיר לנו את הפיקדון בסוף השנה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-02-target-5",
+    "language": "he",
+    "lemma": "ענייני",
+    "forms": [
+      "ענייני",
+      "עניינית"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "קשור לנושא עצמו ולא לדברים אחרים.",
+    "example": "השיחה הייתה עניינית, ומצאנו פתרון מהר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-03-target-1",
+    "language": "he",
+    "lemma": "חיוב",
+    "forms": [
+      "חיוב",
+      "בחיוב"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "דרישה לשלם סכום כסף על משהו.",
+    "example": "הייתה טעות בחיוב, ושילמתי יותר מדי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-03-target-2",
+    "language": "he",
+    "lemma": "מחלוקת",
+    "forms": [
+      "מחלוקת",
+      "במחלוקת",
+      "שבמחלוקת"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו אנשים אינם מסכימים על נושא מסוים.",
+    "example": "הסכום שנצטרך לשלם עדיין נמצא במחלוקת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-03-target-3",
+    "language": "he",
+    "lemma": "לצרף",
+    "forms": [
+      "לצרף",
+      "צירף"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "הוסיף דבר אחד לדבר אחר או שלח אותו יחד איתו.",
+    "example": "הוא צירף תמונה להודעה ששלח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-03-target-4",
+    "language": "he",
+    "lemma": "זיכוי",
+    "forms": [
+      "זיכוי",
+      "הזיכוי",
+      "שהזיכוי"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "החזרת כסף שנגבה, או הפחתת הסכום שצריך לשלם.",
+    "example": "הזיכוי הופיע בחשבון אחרי יומיים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-03-target-5",
+    "language": "he",
+    "lemma": "מעקב",
+    "forms": [
+      "מעקב"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "בדיקה חוזרת כדי לדעת מה קורה ואם יש שינוי.",
+    "example": "אני עושה מעקב אחרי הבקשה ששלחתי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-04-target-1",
+    "language": "he",
+    "lemma": "הסתייגות",
+    "forms": [
+      "הסתייגות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "הבעת ספק או התנגדות לחלק מהצעה, בלי לדחות בהכרח את כולה.",
+    "example": "היא הביעה הסתייגות מן המחיר, אך תמכה ברעיון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-04-target-2",
+    "language": "he",
+    "lemma": "נגישות",
+    "forms": [
+      "נגישות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "האפשרות להגיע למקום או להשתמש בשירות, גם לאנשים עם מגבלות שונות.",
+    "example": "הוספת מעלית שיפרה את הנגישות לבניין.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-04-target-3",
+    "language": "he",
+    "lemma": "תקדים",
+    "forms": [
+      "תקדים"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מקרה קודם שעשוי לשמש דוגמה להחלטות במקרים דומים.",
+    "example": "ההחלטה עלולה ליצור תקדים גם לבניינים אחרים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-04-target-4",
+    "language": "he",
+    "lemma": "הכרעה",
+    "forms": [
+      "הכרעה",
+      "ההכרעה"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "החלטה בין אפשרויות או עמדות לאחר דיון או התלבטות.",
+    "example": "ההכרעה בעניין נדחתה עד לקבלת הנתונים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-04-target-5",
+    "language": "he",
+    "lemma": "חלופה",
+    "forms": [
+      "חלופה",
+      "חלופות",
+      "החלופות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "אפשרויות שיכולות לבוא במקום האפשרות שנבחרה או הוצעה.",
+    "example": "בדקנו כמה חלופות לפני שהזמנו את הציוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-01-target-1",
+    "language": "he",
+    "lemma": "שער",
+    "forms": [
+      "שער",
+      "השער"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מקום בנמל התעופה שממנו עולים למטוס.",
+    "example": "על המסך כתוב שהשער שלנו הוא מספר שש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-01-target-2",
+    "language": "he",
+    "lemma": "מזוודה",
+    "forms": [
+      "מזוודה",
+      "המזוודה"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "תיק גדול וסגור שבו אורזים בגדים ודברים לנסיעה.",
+    "example": "שמתי את המזוודה ליד הדלת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-01-target-3",
+    "language": "he",
+    "lemma": "עיכוב",
+    "forms": [
+      "עיכוב"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו משהו קורה מאוחר יותר מהזמן שתוכנן.",
+    "example": "בגלל עיכוב יצאנו חצי שעה מאוחר יותר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-01-target-4",
+    "language": "he",
+    "lemma": "מסדרון",
+    "forms": [
+      "מסדרון",
+      "המסדרון"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מעבר בתוך בניין שממנו נכנסים לחדרים.",
+    "example": "החדר שלי נמצא בסוף המסדרון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-01-target-5",
+    "language": "he",
+    "lemma": "דרכון",
+    "forms": [
+      "דרכון",
+      "שהדרכון"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מסמך אישי עם תמונה שמציגים כשנוסעים למדינה אחרת.",
+    "example": "בדקתי שהדרכון שלי נמצא בתיק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-02-target-1",
+    "language": "he",
+    "lemma": "מסלול",
+    "forms": [
+      "מסלול",
+      "במסלול",
+      "המסלול",
+      "למסלול"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "דרך מתוכננת שבה הולכים או נוסעים.",
+    "example": "בחרנו מסלול קצר ליד הים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-02-target-2",
+    "language": "he",
+    "lemma": "תצפית",
+    "forms": [
+      "תצפית",
+      "לתצפית"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מקום שממנו אפשר לראות שטח גדול מסביב.",
+    "example": "עצרנו בתצפית והסתכלנו על ההרים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-02-target-3",
+    "language": "he",
+    "lemma": "מוצל",
+    "forms": [
+      "מוצל"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "נמצא בצל, במקום שהשמש לא מגיעה אליו ישירות.",
+    "example": "ישבנו במקום מוצל מתחת לעץ.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-02-target-4",
+    "language": "he",
+    "lemma": "בטיחות",
+    "forms": [
+      "בטיחות",
+      "הבטיחות",
+      "שהבטיחות"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "שמירה על אנשים כדי שלא ייפגעו או ייכנסו לסכנה.",
+    "example": "הבטיחות חשובה יותר מסיום הטיול בזמן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-02-target-5",
+    "language": "he",
+    "lemma": "עקבות",
+    "forms": [
+      "עקבות"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "סימנים שנשארים אחרי שאדם או בעל חיים עבר במקום.",
+    "example": "ראינו עקבות של כלב בחול.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-03-target-1",
+    "language": "he",
+    "lemma": "פיצוי",
+    "forms": [
+      "פיצוי"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "כסף או דבר אחר שנותנים לאדם בגלל נזק או בעיה שנגרמו לו.",
+    "example": "המלון הציע פיצוי על החדר שלא היה מוכן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-03-target-2",
+    "language": "he",
+    "lemma": "התחייבות",
+    "forms": [
+      "התחייבות"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הבטחה ברורה לעשות משהו או לעמוד בתנאי מסוים.",
+    "example": "נתתי התחייבות לסיים את העבודה עד יום חמישי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-03-target-3",
+    "language": "he",
+    "lemma": "פער",
+    "forms": [
+      "פער",
+      "הפער",
+      "והפער"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הבדל בין שני דברים או בין מה שרצינו למה שקרה.",
+    "example": "הפער בין המחיר הישן לחדש גדול מאוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-03-target-4",
+    "language": "he",
+    "lemma": "פשרה",
+    "forms": [
+      "פשרה",
+      "הפשרה"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "פתרון שבו כל צד מוותר על חלק מהרצונות שלו כדי להסכים.",
+    "example": "הפשרה הייתה להיפגש באמצע הדרך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-03-target-5",
+    "language": "he",
+    "lemma": "להיכנע",
+    "forms": [
+      "להיכנע",
+      "נכנע"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הפסיק להתנגד וקיבל את מה שהצד השני רצה.",
+    "example": "אחרי ויכוח ארוך הוא נכנע והסכים להצעה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-04-target-1",
+    "language": "he",
+    "lemma": "תשתית",
+    "forms": [
+      "תשתית",
+      "תשתיות",
+      "התשתיות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מערכות בסיסיות שמאפשרות למקום לפעול, כגון מים, חשמל ותחבורה.",
+    "example": "השכונה החדשה זקוקה לתשתיות תחבורה טובות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-04-target-2",
+    "language": "he",
+    "lemma": "תלות",
+    "forms": [
+      "תלות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו אדם או מערכת זקוקים לדבר אחר כדי לפעול או להתקיים.",
+    "example": "העבודה מרחוק הגבירה את התלות בחיבור לאינטרנט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-04-target-3",
+    "language": "he",
+    "lemma": "השלכה",
+    "forms": [
+      "השלכה",
+      "השלכות",
+      "ההשלכות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "תוצאות והשפעות של פעולה או החלטה.",
+    "example": "לפני השינוי צריך לבדוק את ההשלכות על התושבים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-04-target-4",
+    "language": "he",
+    "lemma": "לווסת",
+    "forms": [
+      "לווסת"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "להתאים את הכמות או העוצמה של משהו כדי לשמור על מצב רצוי.",
+    "example": "אפשר לווסת את זרימת המים באמצעות הברז.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-04-target-5",
+    "language": "he",
+    "lemma": "איזון",
+    "forms": [
+      "איזון",
+      "האיזון"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו צרכים או כוחות שונים מקבלים משקל מתאים ביחס זה לזה.",
+    "example": "אנחנו מחפשים איזון בין עבודה למנוחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-01-target-1",
+    "language": "he",
+    "lemma": "להיפגע",
+    "forms": [
+      "להיפגע",
+      "נפגעה"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הרגישה כאב או עצב בגלל דבר שמישהו אמר או עשה.",
+    "example": "היא נפגעה כשלא הזמינו אותה למפגש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-01-target-2",
+    "language": "he",
+    "lemma": "להתברר",
+    "forms": [
+      "להתברר",
+      "התברר"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "נעשה ברור אחרי שקודם לא ידעו אותו.",
+    "example": "התברר שהחנות פתוחה גם בערב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-01-target-3",
+    "language": "he",
+    "lemma": "להתכוון",
+    "forms": [
+      "להתכוון",
+      "התכוון"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "רצה או תכנן לעשות משהו.",
+    "example": "הוא התכוון להתקשר אליי אחרי העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-01-target-4",
+    "language": "he",
+    "lemma": "להתנצל",
+    "forms": [
+      "להתנצל",
+      "התנצל"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "אמר שהוא מצטער על משהו לא נעים שעשה.",
+    "example": "הוא התנצל על כך שהגיע באיחור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-01-target-5",
+    "language": "he",
+    "lemma": "לברר",
+    "forms": [
+      "לברר"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "לשאול ולבדוק כדי לדעת מה נכון או מה קרה.",
+    "example": "אני רוצה לברר באיזו שעה מתחילה הפגישה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-02-target-1",
+    "language": "he",
+    "lemma": "מותש",
+    "forms": [
+      "מותש",
+      "מותשת"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "עייף מאוד, כמעט בלי כוח להמשיך.",
+    "example": "אחרי יום ארוך היא הייתה מותשת ורצתה לישון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-02-target-2",
+    "language": "he",
+    "lemma": "גבול",
+    "forms": [
+      "גבול"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "קו או כלל שמראה עד איפה אפשר להגיע ומה לא מתאים לנו.",
+    "example": "היא הציבה גבול וביקשה שלא יתקשרו אחרי עשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-02-target-3",
+    "language": "he",
+    "lemma": "להצדיק",
+    "forms": [
+      "להצדיק"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "להסביר למה החלטה או מעשה הם נכונים או הגיוניים.",
+    "example": "הוא ניסה להצדיק את האיחור שלו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-02-target-4",
+    "language": "he",
+    "lemma": "הקלה",
+    "forms": [
+      "הקלה"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הרגשה טובה כשדאגה, כאב או קושי נעשים קטנים יותר.",
+    "example": "הרגשתי הקלה כששמעתי שהכול בסדר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-02-target-5",
+    "language": "he",
+    "lemma": "סירוב",
+    "forms": [
+      "סירוב",
+      "הסירוב"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "תשובה שבה אומרים שלא רוצים או לא מסכימים לעשות משהו.",
+    "example": "קיבלתי את הסירוב שלה בלי לכעוס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-03-target-1",
+    "language": "he",
+    "lemma": "אכפתיות",
+    "forms": [
+      "אכפתיות"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "יחס שמראה שחשוב לנו מה קורה לאדם אחר.",
+    "example": "הוא הראה אכפתיות ושאל אם אני צריך עזרה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-03-target-2",
+    "language": "he",
+    "lemma": "להתגונן",
+    "forms": [
+      "להתגונן"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "לנסות להגן על עצמנו מפגיעה או מביקורת.",
+    "example": "היא הקשיבה לדבריו בלי לנסות להתגונן מיד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-03-target-3",
+    "language": "he",
+    "lemma": "ודאות",
+    "forms": [
+      "ודאות",
+      "הוודאות"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "ידיעה ברורה שמשהו נכון או יקרה.",
+    "example": "חוסר הוודאות לגבי מועד המעבר הקשה עלינו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-03-target-4",
+    "language": "he",
+    "lemma": "הבהרה",
+    "forms": [
+      "הבהרה"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הסבר נוסף שעוזר להבין דבר שלא היה ברור.",
+    "example": "ביקשתי הבהרה לגבי השאלה האחרונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-03-target-5",
+    "language": "he",
+    "lemma": "מסקנה",
+    "forms": [
+      "מסקנה",
+      "למסקנה"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "רעיון או החלטה שאליהם מגיעים אחרי שחושבים ובודקים.",
+    "example": "אחרי השיחה הגענו למסקנה שכדאי לחכות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-04-target-1",
+    "language": "he",
+    "lemma": "הדדיות",
+    "forms": [
+      "הדדיות"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "קשר שבו היחס, העזרה או ההשפעה פועלים לשני הכיוונים.",
+    "example": "הדדיות בחברות אינה מחייבת לספור כל שיחת טלפון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-04-target-2",
+    "language": "he",
+    "lemma": "לייחס",
+    "forms": [
+      "לייחס"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "לקשור תכונה, כוונה או תוצאה לאדם או לגורם מסוים.",
+    "example": "אין לייחס כל שתיקה לחוסר עניין.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-04-target-3",
+    "language": "he",
+    "lemma": "מחויבות",
+    "forms": [
+      "מחויבות",
+      "למחויבות"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "תחושת חובה ונכונות להתמיד בקשר, בתפקיד או במטרה.",
+    "example": "היא הפגינה מחויבות לצוות גם בתקופה קשה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-04-target-4",
+    "language": "he",
+    "lemma": "לתאם",
+    "forms": [
+      "לתאם"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "להסכים יחד על פרטים כדי שפעולות או תוכניות יתאימו זו לזו.",
+    "example": "צריך לתאם שעה שמתאימה לכל המשתתפים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-04-target-5",
+    "language": "he",
+    "lemma": "הנחה",
+    "forms": [
+      "הנחה",
+      "הנחות",
+      "מההנחות"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "דברים שמקבלים כנכונים לצורך מחשבה או דיון, גם לפני שנבדקו.",
+    "example": "הנתונים החדשים ערערו כמה מן ההנחות שלנו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-01-target-1",
+    "language": "he",
+    "lemma": "מגירה",
+    "forms": [
+      "מגירה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "חלק בארון או בשולחן שמושכים החוצה ושומרים בו דברים.",
+    "example": "המפתחות נמצאים במגירה העליונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-01-target-2",
+    "language": "he",
+    "lemma": "הפתעה",
+    "forms": [
+      "הפתעה",
+      "בהפתעה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הרגשה כשקורה דבר שלא ציפינו לו.",
+    "example": "הוא הביט בה בהפתעה כששמע את החדשות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-01-target-3",
+    "language": "he",
+    "lemma": "לרכוב",
+    "forms": [
+      "לרכוב",
+      "רכבה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לנסוע על אופניים או על בעל חיים, למשל סוס.",
+    "example": "היא רכבה על אופניים לעבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-01-target-4",
+    "language": "he",
+    "lemma": "רשות",
+    "forms": [
+      "רשות"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הסכמה של מישהו לכך שאפשר לעשות דבר מסוים.",
+    "example": "ביקשתי רשות להשתמש במחשב שלו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-01-target-5",
+    "language": "he",
+    "lemma": "זיכרון",
+    "forms": [
+      "זיכרון",
+      "זיכרונות",
+      "הזיכרונות"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "דברים מהעבר שנשארים במחשבה שלנו.",
+    "example": "יש לי זיכרונות נעימים מהבית הישן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-02-target-1",
+    "language": "he",
+    "lemma": "חלוקה",
+    "forms": [
+      "חלוקה"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הפרדה של דבר לחלקים או נתינת חלק לכל אדם.",
+    "example": "עשינו חלוקה של העבודה בין חברי הצוות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-02-target-2",
+    "language": "he",
+    "lemma": "להטריח",
+    "forms": [
+      "להטריח"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לבקש מאדם לעשות משהו שדורש ממנו זמן או מאמץ.",
+    "example": "לא רציתי להטריח אותך בשעה מאוחרת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-02-target-3",
+    "language": "he",
+    "lemma": "פנוי",
+    "forms": [
+      "פנוי"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לא עסוק ולכן יכול לעשות משהו אחר.",
+    "example": "אני פנוי מחר בערב ואוכל לעזור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-02-target-4",
+    "language": "he",
+    "lemma": "עומס",
+    "forms": [
+      "עומס",
+      "העומס"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "כמות גדולה של עבודה או דברים שצריך לטפל בהם.",
+    "example": "העומס בעבודה קטן אחרי שסיימנו את הפרויקט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-02-target-5",
+    "language": "he",
+    "lemma": "אחריות",
+    "forms": [
+      "אחריות",
+      "האחריות"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "החובה לדאוג שמשהו ייעשה ולטפל במה שקורה.",
+    "example": "האחריות להסעה מחר היא שלי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-03-target-1",
+    "language": "he",
+    "lemma": "לתעד",
+    "forms": [
+      "לתעד"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לכתוב, לצלם או להקליט כדי לשמור מידע על משהו.",
+    "example": "רצינו לתעד את הסיפורים של סבא.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-03-target-2",
+    "language": "he",
+    "lemma": "אמין",
+    "forms": [
+      "אמין",
+      "אמינה"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "אפשר לסמוך עליו או להאמין שהוא נכון.",
+    "example": "היא נתנה לנו תשובה אמינה ומדויקת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-03-target-3",
+    "language": "he",
+    "lemma": "משוער",
+    "forms": [
+      "משוער",
+      "משוערות"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לא מדויק לגמרי, אלא קרוב לכמות או למספר הנכון.",
+    "example": "הכמויות במתכון משוערות, ואפשר לשנות אותן מעט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-03-target-4",
+    "language": "he",
+    "lemma": "מרקם",
+    "forms": [
+      "מרקם",
+      "המרקם"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "איך דבר מרגיש כשנוגעים בו או אוכלים אותו, למשל רך או קשה.",
+    "example": "המרקם של הלחם היה רך ונעים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-03-target-5",
+    "language": "he",
+    "lemma": "מרכיב",
+    "forms": [
+      "מרכיב",
+      "מרכיבים",
+      "המרכיבים"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "החלקים או החומרים שמהם מכינים משהו.",
+    "example": "צריך רק שלושה מרכיבים כדי להכין את העוגה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-04-target-1",
+    "language": "he",
+    "lemma": "ירושה",
+    "forms": [
+      "ירושה",
+      "בירושה"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "רכוש או זכויות שעוברים לאדם לאחר מותו של אדם אחר.",
+    "example": "האחים קיבלו את הבית בירושה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-04-target-2",
+    "language": "he",
+    "lemma": "צוואה",
+    "forms": [
+      "צוואה",
+      "בצוואה"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "מסמך שבו אדם קובע מה ייעשה ברכושו לאחר מותו.",
+    "example": "בצוואה פורט כיצד יחולקו החפצים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-04-target-3",
+    "language": "he",
+    "lemma": "זיקה",
+    "forms": [
+      "זיקה",
+      "הזיקה"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "קשר או קרבה בין אנשים, מקומות או רעיונות.",
+    "example": "היא מרגישה זיקה חזקה לעיר שבה גדלה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-04-target-4",
+    "language": "he",
+    "lemma": "ליישב",
+    "forms": [
+      "ליישב"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "למצוא דרך לפתור מחלוקת או להתאים בין דברים שנראים סותרים.",
+    "example": "המגשרת עזרה ליישב את המחלוקת בין השכנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-04-target-5",
+    "language": "he",
+    "lemma": "הסדר",
+    "forms": [
+      "הסדר",
+      "להסדר"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "תנאים מוסכמים שמארגנים עניין או פותרים קושי.",
+    "example": "הגענו להסדר חדש לגבי התשלומים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-01-target-1",
+    "language": "he",
+    "lemma": "מנהג",
+    "forms": [
+      "מנהג",
+      "המנהגים"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "דרכים שבהן אנשים רגילים לפעול במשפחה או בקבוצה שלהם.",
+    "example": "המנהגים במשפחה שלי שונים מעט משלך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-01-target-2",
+    "language": "he",
+    "lemma": "ערוך",
+    "forms": [
+      "ערוך"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מסודר ומוכן לשימוש, למשל שולחן שעליו כלים לארוחה.",
+    "example": "כשהגענו, השולחן כבר היה ערוך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-01-target-3",
+    "language": "he",
+    "lemma": "קידוש",
+    "forms": [
+      "קידוש"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "ברכה שאומרים על יין או מיץ ענבים בשבת ובחג.",
+    "example": "לפני הארוחה עשינו קידוש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-01-target-4",
+    "language": "he",
+    "lemma": "ברכה",
+    "forms": [
+      "ברכה",
+      "הברכה"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מילים שאומרים כדי להודות לאל או לבקש טוב.",
+    "example": "היא הקשיבה לברכה לפני תחילת הארוחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-01-target-5",
+    "language": "he",
+    "lemma": "חלה",
+    "forms": [
+      "חלה",
+      "מהחלה"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "לחם שמקובל לאכול בשבת ובחגים, לעיתים בצורת צמה.",
+    "example": "כל אחד לקח חתיכה מהחלה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-02-target-1",
+    "language": "he",
+    "lemma": "מתנדב",
+    "forms": [
+      "מתנדב",
+      "מתנדבים",
+      "המתנדבים"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "אדם שבוחר לעזור או לעבוד בלי לקבל שכר.",
+    "example": "מתנדבים הגיעו לארוז אוכל למשפחות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-02-target-2",
+    "language": "he",
+    "lemma": "תרומה",
+    "forms": [
+      "תרומה",
+      "תרומות"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "כסף או דברים שנותנים כדי לעזור לאנשים או לפעילות מסוימת.",
+    "example": "אספנו תרומות כדי לקנות מזון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-02-target-3",
+    "language": "he",
+    "lemma": "פרטיות",
+    "forms": [
+      "פרטיות"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "האפשרות לשמור דברים אישיים בלי שאחרים ידעו או יראו אותם.",
+    "example": "חשוב לשמור על פרטיות ולא לפרסם תמונה בלי רשות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-02-target-4",
+    "language": "he",
+    "lemma": "איסוף",
+    "forms": [
+      "איסוף"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "לקיחה של דברים ממקום מסוים או הבאתם למקום אחד.",
+    "example": "שעת האיסוף של החבילות היא ארבע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-02-target-5",
+    "language": "he",
+    "lemma": "צדקה",
+    "forms": [
+      "צדקה"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "עזרה בכסף או בדברים לאנשים שזקוקים לכך, גם כחלק מהמסורת היהודית.",
+    "example": "המשפחה נותנת צדקה לפני החג.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-03-target-1",
+    "language": "he",
+    "lemma": "מסורת",
+    "forms": [
+      "מסורת",
+      "המסורת"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מנהגים, סיפורים וידע שעוברים מאנשים מבוגרים לדורות הבאים.",
+    "example": "זאת מסורת משפחתית שאנחנו רוצים לשמור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-03-target-2",
+    "language": "he",
+    "lemma": "עמדה",
+    "forms": [
+      "עמדה"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מה שאדם חושב על נושא מסוים.",
+    "example": "הוא הסביר את העמדה שלו והקשיב לאחרים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-03-target-3",
+    "language": "he",
+    "lemma": "פרשנות",
+    "forms": [
+      "פרשנות",
+      "לפרשנות"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "הדרך שבה מבינים ומסבירים טקסט, רעיון או אירוע.",
+    "example": "הקשבנו לפרשנות אחרת של הסיפור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-03-target-4",
+    "language": "he",
+    "lemma": "בהכרח",
+    "forms": [
+      "בהכרח"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "באופן שחייב להיות נכון או לקרות.",
+    "example": "מחיר גבוה אינו אומר בהכרח שהמוצר טוב יותר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-03-target-5",
+    "language": "he",
+    "lemma": "הבחנה",
+    "forms": [
+      "הבחנה"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "הבנת ההבדל בין דברים שנראים דומים.",
+    "example": "יש הבחנה בין ביקורת על רעיון לבין פגיעה באדם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-04-target-1",
+    "language": "he",
+    "lemma": "נוסח",
+    "forms": [
+      "נוסח"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "הצורה המדויקת שבה מילים של טקסט או אמירה מסודרות.",
+    "example": "קראנו נוסח אחר של אותו פיוט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-04-target-2",
+    "language": "he",
+    "lemma": "השתייכות",
+    "forms": [
+      "השתייכות"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "היות חלק מקבוצה או התחושה שאדם שייך אליה.",
+    "example": "המפגשים חיזקו את תחושת ההשתייכות לקהילה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-04-target-3",
+    "language": "he",
+    "lemma": "אחידות",
+    "forms": [
+      "אחידות",
+      "האחידות"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו דברים דומים זה לזה או פועלים לפי אותה צורה.",
+    "example": "העורכת ביקשה אחידות בכתיבת התאריכים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-04-target-4",
+    "language": "he",
+    "lemma": "רציפות",
+    "forms": [
+      "רציפות"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "המשך של פעולה או קשר בלי הפסקות שמנתקות בין החלקים.",
+    "example": "המורה ניסתה לשמור על רציפות בלימוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-04-target-5",
+    "language": "he",
+    "lemma": "להנהיג",
+    "forms": [
+      "להנהיג"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "לקבוע דרך פעולה חדשה ולהתחיל להשתמש בה בקבוצה או במוסד.",
+    "example": "הספרייה החליטה להנהיג שעות פתיחה חדשות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-01-target-1",
+    "language": "he",
+    "lemma": "אימון",
+    "forms": [
+      "אימון",
+      "לאימון"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "פעילות שחוזרים עליה כדי לשפר יכולת, למשל בספורט.",
+    "example": "הגעתי לאימון בפארק בשבע בבוקר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-01-target-2",
+    "language": "he",
+    "lemma": "חימום",
+    "forms": [
+      "חימום",
+      "בחימום"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "תנועות קלות שעושים לפני פעילות גופנית כדי להכין את הגוף.",
+    "example": "התחלנו בחימום לפני הריצה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-01-target-3",
+    "language": "he",
+    "lemma": "קצב",
+    "forms": [
+      "קצב",
+      "שהקצב"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "המהירות שבה עושים פעולה או שבה משהו קורה.",
+    "example": "רצנו בקצב שאפשר לנו גם לדבר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-01-target-4",
+    "language": "he",
+    "lemma": "כאב",
+    "forms": [
+      "כאב"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הרגשה לא נעימה בגוף כשמשהו נפגע או לא בסדר.",
+    "example": "הרגשתי כאב ברגל והפסקתי לרוץ.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-01-target-5",
+    "language": "he",
+    "lemma": "להשיג",
+    "forms": [
+      "להשיג"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "להגיע למישהו שנמצא לפנינו או לקבל דבר שרוצים.",
+    "example": "הוא רץ מהר כדי להשיג את הקבוצה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-02-target-1",
+    "language": "he",
+    "lemma": "פיגור",
+    "forms": [
+      "פיגור",
+      "בפיגור"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו יש פחות נקודות, או שההתקדמות איטית מהנדרש.",
+    "example": "הקבוצה שלנו הייתה בפיגור של שתי נקודות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-02-target-2",
+    "language": "he",
+    "lemma": "זריקה",
+    "forms": [
+      "זריקה",
+      "הזריקה"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "שליחת כדור או חפץ מהיד לאוויר.",
+    "example": "הזריקה שלה לסל הייתה מדויקת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-02-target-3",
+    "language": "he",
+    "lemma": "להשתלם",
+    "forms": [
+      "להשתלם",
+      "השתלם"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הביא תוצאה טובה שהייתה שווה את הזמן או המאמץ.",
+    "example": "האימון השתלם, והפעם הצלחתי לסיים את הריצה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-02-target-4",
+    "language": "he",
+    "lemma": "מסירה",
+    "forms": [
+      "מסירה",
+      "במסירה"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "העברת כדור לשחקן אחר באותה קבוצה.",
+    "example": "היא בחרה במסירה לשחקנית שעמדה לידה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-02-target-5",
+    "language": "he",
+    "lemma": "לקלוע",
+    "forms": [
+      "לקלוע",
+      "קלעה",
+      "וקלעה"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הכניסה כדור לסל או פגעה במטרה.",
+    "example": "היא קלעה לסל בסוף המשחק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-03-target-1",
+    "language": "he",
+    "lemma": "שיקום",
+    "forms": [
+      "שיקום"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "תהליך של חזרה לתפקוד אחרי פגיעה או מחלה.",
+    "example": "אחרי הפציעה הוא עבר שיקום וחזר ללכת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-03-target-2",
+    "language": "he",
+    "lemma": "תסכול",
+    "forms": [
+      "תסכול"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הרגשה קשה כשמנסים לעשות משהו ולא מצליחים כמו שרוצים.",
+    "example": "הוא הרגיש תסכול כשלא הצליח לסיים את המשימה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-03-target-3",
+    "language": "he",
+    "lemma": "העמסה",
+    "forms": [
+      "העמסה",
+      "שהעמסה"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הוספה של משקל או מאמץ, למשל על הגוף בזמן פעילות.",
+    "example": "העמסה מהירה מדי באימון עלולה לגרום לכאב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-03-target-4",
+    "language": "he",
+    "lemma": "מדד",
+    "forms": [
+      "מדד",
+      "מדדים"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "דברים שבודקים או מודדים כדי לדעת מה המצב ואם יש שינוי.",
+    "example": "בחרנו מדדים שיעזרו לנו לבדוק את ההתקדמות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-03-target-5",
+    "language": "he",
+    "lemma": "להתאושש",
+    "forms": [
+      "להתאושש"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "לחזור להרגשה טובה ולכוח אחרי מאמץ או קושי.",
+    "example": "אחרי הריצה הייתי צריך זמן להתאושש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-04-target-1",
+    "language": "he",
+    "lemma": "הקצאה",
+    "forms": [
+      "הקצאה"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "ייעוד של כסף, זמן או משאבים אחרים למטרה מסוימת.",
+    "example": "הקצאה נוספת לחינוך תאפשר לפתוח כיתות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-04-target-2",
+    "language": "he",
+    "lemma": "תחרותיות",
+    "forms": [
+      "תחרותיות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "נטייה להתחרות ולרצות להצליח יותר מאחרים.",
+    "example": "תחרותיות יכולה לעודד מאמץ, אך גם ליצור לחץ.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-04-target-3",
+    "language": "he",
+    "lemma": "הישגיות",
+    "forms": [
+      "הישגיות",
+      "שהישגיות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "שאיפה להגיע להישגים גבוהים ולשפר תוצאות.",
+    "example": "המאמן שילב הישגיות עם דאגה לבריאות השחקנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-04-target-4",
+    "language": "he",
+    "lemma": "תועלת",
+    "forms": [
+      "תועלת",
+      "התועלת"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הדבר הטוב או העזרה שמפיקים מפעולה או מדבר מסוים.",
+    "example": "בדקנו אם השינוי הביא תועלת לתלמידים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-04-target-5",
+    "language": "he",
+    "lemma": "שקיפות",
+    "forms": [
+      "שקיפות",
+      "השקיפות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הצגת מידע ושיקולים באופן שמאפשר לאחרים להבין ולבדוק אותם.",
+    "example": "פרסום התקציב נועד להגביר את השקיפות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-01-target-1",
+    "language": "he",
+    "lemma": "תיקייה",
+    "forms": [
+      "תיקייה"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "מקום במחשב שבו שומרים ומסדרים קבצים.",
+    "example": "שמרתי את התמונות בתיקייה חדשה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-01-target-2",
+    "language": "he",
+    "lemma": "גיבוי",
+    "forms": [
+      "גיבוי",
+      "בגיבוי"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "עותק נוסף של מידע ששומרים כדי שלא יאבד.",
+    "example": "עשיתי גיבוי לתמונות לפני שהחלפתי טלפון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-01-target-3",
+    "language": "he",
+    "lemma": "הגדרות",
+    "forms": [
+      "הגדרות",
+      "ההגדרות"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "האפשרויות שבהן בוחרים איך מכשיר או תוכנה יעבדו.",
+    "example": "פתחתי את ההגדרות ושיניתי את השפה לעברית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-01-target-4",
+    "language": "he",
+    "lemma": "להתחבר",
+    "forms": [
+      "להתחבר"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "להיכנס לחשבון במחשב או בטלפון בעזרת פרטים אישיים.",
+    "example": "צריך להתחבר לחשבון כדי לראות את התמונות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-01-target-5",
+    "language": "he",
+    "lemma": "עותק",
+    "forms": [
+      "עותק"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "דבר נוסף שזהה לדבר המקורי או מכיל את אותו מידע.",
+    "example": "שמרתי עותק של המסמך במחשב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-02-target-1",
+    "language": "he",
+    "lemma": "קישור",
+    "forms": [
+      "קישור",
+      "שבקישור",
+      "בקישור"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "כתובת שאפשר ללחוץ עליה כדי לפתוח דף או קובץ.",
+    "example": "שלחתי לך קישור לאתר של המוזיאון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-02-target-2",
+    "language": "he",
+    "lemma": "חשוד",
+    "forms": [
+      "חשוד",
+      "חשודה"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "נראה כאילו משהו בו לא תקין או לא אמיתי.",
+    "example": "ההודעה נראתה חשודה ולכן לא עניתי לה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-02-target-3",
+    "language": "he",
+    "lemma": "יישומון",
+    "forms": [
+      "יישומון",
+      "היישומון"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "תוכנה קטנה במחשב או בטלפון שעוזרת לבצע פעולה מסוימת.",
+    "example": "פתחתי את היישומון כדי לבדוק מתי מגיע האוטובוס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-02-target-4",
+    "language": "he",
+    "lemma": "התראה",
+    "forms": [
+      "התראה"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "הודעה שמושכת תשומת לב לדבר שקרה או עלול לקרות.",
+    "example": "קיבלתי התראה שהסוללה עומדת להיגמר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-02-target-5",
+    "language": "he",
+    "lemma": "אבטחה",
+    "forms": [
+      "אבטחה",
+      "באבטחה"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "פעולות שנועדו להגן על אנשים, מקומות או מידע.",
+    "example": "הוא עובד באבטחה של מערכות מחשב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-03-target-1",
+    "language": "he",
+    "lemma": "דחיפות",
+    "forms": [
+      "דחיפות",
+      "הדחיפות"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "מידת הצורך לטפל בדבר מהר, בלי לחכות.",
+    "example": "טיפלנו בבקשות לפי רמת הדחיפות שלהן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-03-target-2",
+    "language": "he",
+    "lemma": "הטיה",
+    "forms": [
+      "הטיה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "נטייה להעדיף צד או אפשרות מסוימים באופן שאינו הוגן.",
+    "example": "הם בדקו אם יש הטיה בדרך שבה המערכת בוחרת עובדים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-03-target-3",
+    "language": "he",
+    "lemma": "בקרה",
+    "forms": [
+      "בקרה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "בדיקה קבועה שהעבודה נעשית נכון ושאין טעויות.",
+    "example": "הוספנו בקרה כדי למצוא בעיות בזמן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-03-target-4",
+    "language": "he",
+    "lemma": "מדגם",
+    "forms": [
+      "מדגם"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "חלק קטן מתוך קבוצה גדולה, שבודקים כדי ללמוד על כולה.",
+    "example": "בדקנו מדגם של עשרים בקשות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-03-target-5",
+    "language": "he",
+    "lemma": "יעילות",
+    "forms": [
+      "יעילות"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "היכולת להשיג תוצאה טובה בלי לבזבז זמן או מאמץ.",
+    "example": "חלוקה ברורה של העבודה עזרה לשפר את היעילות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-04-target-1",
+    "language": "he",
+    "lemma": "משלב",
+    "forms": [
+      "משלב",
+      "המשלב"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "סגנון לשוני המתאים למצב מסוים, כגון דיבור יומיומי או כתיבה רשמית.",
+    "example": "במכתב רשמי בחרה במשלב שונה מזה של הודעה לחברה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-04-target-2",
+    "language": "he",
+    "lemma": "הקשר",
+    "forms": [
+      "הקשר",
+      "להקשר"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "הנסיבות או הדברים שסביב אמירה ועוזרים להבין את משמעותה.",
+    "example": "בלי ההקשר, המשפט נשמע כמו הבטחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-04-target-3",
+    "language": "he",
+    "lemma": "מהימנות",
+    "forms": [
+      "מהימנות"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "המידה שבה אפשר לסמוך על מידע או על מקור כנכונים ומדויקים.",
+    "example": "בדקנו את מהימנות הידיעה לפני הפרסום.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-04-target-4",
+    "language": "he",
+    "lemma": "לשמר",
+    "forms": [
+      "לשמר"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "לפעול כדי שדבר ימשיך להתקיים או לא יאבד את תכונותיו.",
+    "example": "חשוב לשמר את המסמכים הישנים בתנאים מתאימים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-04-target-5",
+    "language": "he",
+    "lemma": "שיפוט",
+    "forms": [
+      "שיפוט",
+      "בשיפוט"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "הערכה ושקילה של מידע כדי להגיע לדעה או להחלטה.",
+    "example": "במצב מורכב נדרש שיפוט זהיר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-01-target-1",
+    "language": "he",
+    "lemma": "הערה",
+    "forms": [
+      "הערה",
+      "הערות"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "דבר קצר שכותבים או אומרים כדי לזכור, להסביר או לתקן.",
+    "example": "כתבתי הערות בזמן הפגישה כדי לא לשכוח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-01-target-2",
+    "language": "he",
+    "lemma": "משימה",
+    "forms": [
+      "משימה",
+      "המשימה"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "עבודה או פעולה שצריך לעשות.",
+    "example": "המשימה שלי היא להכין את הרשימה עד מחר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-01-target-3",
+    "language": "he",
+    "lemma": "להתבייש",
+    "forms": [
+      "להתבייש",
+      "התבייש"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "הרגיש לא נוח או חשש ממה שאחרים יחשבו עליו.",
+    "example": "הוא התבייש לשאול, אבל בסוף הרים את היד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-01-target-4",
+    "language": "he",
+    "lemma": "לצפות",
+    "forms": [
+      "לצפות",
+      "מצפה"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "מחכה שמשהו יקרה או חושב שכך צריך להיות.",
+    "example": "המנהל מצפה לקבל את העבודה ביום ראשון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-01-target-5",
+    "language": "he",
+    "lemma": "אישור",
+    "forms": [
+      "אישור"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "הודעה שמשהו נכון, מתקבל או מותר.",
+    "example": "קיבלתי אישור שהמסמך הגיע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-02-target-1",
+    "language": "he",
+    "lemma": "מועד",
+    "forms": [
+      "מועד",
+      "במועד"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "זמן שנקבע מראש לדבר מסוים.",
+    "example": "מועד הפגישה הוא יום שני בשעה עשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-02-target-2",
+    "language": "he",
+    "lemma": "מראש",
+    "forms": [
+      "מראש"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "לפני שהדבר קורה, ולא ברגע האחרון.",
+    "example": "הודעתי מראש שלא אוכל להגיע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-02-target-3",
+    "language": "he",
+    "lemma": "עדכון",
+    "forms": [
+      "עדכון"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "מידע חדש על מה שקורה או על שינוי במצב.",
+    "example": "שלחתי לצוות עדכון על העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-02-target-4",
+    "language": "he",
+    "lemma": "הארכה",
+    "forms": [
+      "הארכה"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "נתינה של זמן נוסף מעבר לזמן שנקבע.",
+    "example": "ביקשתי הארכה של יום כדי לסיים את העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-02-target-5",
+    "language": "he",
+    "lemma": "עדיפות",
+    "forms": [
+      "עדיפות",
+      "העדיפויות"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "הבחירה במה חשוב יותר ומה צריך לעשות קודם.",
+    "example": "סדר העדיפויות שלנו השתנה אחרי השיחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-03-target-1",
+    "language": "he",
+    "lemma": "משוב",
+    "forms": [
+      "משוב",
+      "המשוב"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "תגובה על עבודה או פעולה, שעוזרת להבין מה טוב ומה אפשר לשפר.",
+    "example": "המשוב שקיבלתי עזר לי לשפר את העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-03-target-2",
+    "language": "he",
+    "lemma": "יעד",
+    "forms": [
+      "יעד",
+      "היעדים"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "תוצאה שרוצים להגיע אליה.",
+    "example": "הצלחנו להגיע לכל היעדים שקבענו לחודש הזה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-03-target-3",
+    "language": "he",
+    "lemma": "עמית",
+    "forms": [
+      "עמית",
+      "עמיתים"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "אדם שעובד עם אדם אחר או עוסק באותו תחום.",
+    "example": "שאלתי שני עמיתים אם הם יכולים לבדוק את המסמך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-03-target-4",
+    "language": "he",
+    "lemma": "ציפייה",
+    "forms": [
+      "ציפייה",
+      "ציפיות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "מחשבה או תקווה שמשהו יקרה, או דרישה ממישהו.",
+    "example": "דיברנו על ציפיות כדי להבין מה כל אחד צריך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-03-target-5",
+    "language": "he",
+    "lemma": "מסוגלות",
+    "forms": [
+      "מסוגלות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "יכולת לעשות דבר מסוים או להתמודד עם קושי.",
+    "example": "ההצלחה הקטנה נתנה לה תחושת מסוגלות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-04-target-1",
+    "language": "he",
+    "lemma": "מתאם",
+    "forms": [
+      "מתאם"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "קשר סטטיסטי שבו שינויים בדבר אחד קשורים לשינויים בדבר אחר, בלי להוכיח שאחד גורם לאחר.",
+    "example": "נמצא מתאם בין שעות השינה לבין הריכוז.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-04-target-2",
+    "language": "he",
+    "lemma": "סיבתיות",
+    "forms": [
+      "סיבתיות"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "קשר שבו גורם מסוים מביא לתוצאה מסוימת.",
+    "example": "מתאם לבדו אינו מוכיח סיבתיות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-04-target-3",
+    "language": "he",
+    "lemma": "תפוקה",
+    "forms": [
+      "תפוקה"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "כמות התוצרים או העבודה שהושלמה בזמן מסוים.",
+    "example": "המערכת החדשה הגדילה את התפוקה היומית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-04-target-4",
+    "language": "he",
+    "lemma": "מדיניות",
+    "forms": [
+      "מדיניות",
+      "המדיניות"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "עקרונות וכללים שמכוונים החלטות ופעולות של גוף או ארגון.",
+    "example": "החברה שינתה את מדיניות העבודה מהבית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-04-target-5",
+    "language": "he",
+    "lemma": "להסיק",
+    "forms": [
+      "להסיק"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "להגיע למסקנה מתוך מידע, ראיות או שיקולים.",
+    "example": "קשה להסיק מסקנה ברורה ממקרה אחד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-05-target-1",
+    "language": "he",
+    "lemma": "מרפאה",
+    "forms": [
+      "מרפאה",
+      "למרפאה"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מקום שבו מקבלים טיפול רפואי או עוברים בדיקות, בדרך כלל בלי להתאשפז.",
+    "example": "המרפאה פתוחה גם אחר הצוהריים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-05-target-2",
+    "language": "he",
+    "lemma": "שיעול",
+    "forms": [
+      "שיעול",
+      "השיעול"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "הוצאה פתאומית של אוויר מן הריאות דרך הפה, לעיתים בגלל גירוי בגרון.",
+    "example": "השיעול העיר אותו בלילה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-05-target-3",
+    "language": "he",
+    "lemma": "בדיקה",
+    "forms": [
+      "בדיקה"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "פעולה שנועדה לברר את מצבו של דבר או של אדם.",
+    "example": "הרופאה ערכה בדיקה לפני שנתנה הנחיות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-05-target-4",
+    "language": "he",
+    "lemma": "תור",
+    "forms": [
+      "תור"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מקום בסדר ההמתנה לקבלת שירות, או זמן שנקבע מראש לקבלת שירות.",
+    "example": "קבעתי תור לרופא, ובמרפאה חיכיתי עד שהגיע תורי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-05-target-5",
+    "language": "he",
+    "lemma": "לברר",
+    "forms": [
+      "לברר"
+    ],
+    "level": "gimel",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "לשאול ולבדוק כדי לדעת מה נכון או מה קרה.",
+    "example": "אני רוצה לברר באיזו שעה מתחילה הפגישה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-05-target-1",
+    "language": "he",
+    "lemma": "רציף",
+    "forms": [
+      "רציף",
+      "לרציף",
+      "הרציף"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "שטח בתחנה שבו מחכים לרכבת ועולים אליה.",
+    "example": "הרכבת תצא מרציף שלוש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-05-target-2",
+    "language": "he",
+    "lemma": "כיוון",
+    "forms": [
+      "כיוון"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הצד שאליו פונים או מתקדמים.",
+    "example": "בדקנו שהאוטובוס נוסע בכיוון הנכון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-05-target-3",
+    "language": "he",
+    "lemma": "החלפה",
+    "forms": [
+      "החלפה"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מעבר מדבר אחד לאחר שבא במקומו, למשל מרכבת אחת לאחרת.",
+    "example": "הנסיעה דורשת החלפה בתחנה המרכזית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-05-target-4",
+    "language": "he",
+    "lemma": "עיכוב",
+    "forms": [
+      "עיכוב"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו משהו קורה מאוחר יותר מהזמן שתוכנן.",
+    "example": "בגלל עיכוב יצאנו חצי שעה מאוחר יותר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-05-target-5",
+    "language": "he",
+    "lemma": "לברר",
+    "forms": [
+      "לברר"
+    ],
+    "level": "gimel",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "לשאול ולבדוק כדי לדעת מה נכון או מה קרה.",
+    "example": "אני רוצה לברר באיזו שעה מתחילה הפגישה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-05-target-1",
+    "language": "he",
+    "lemma": "הזמנה",
+    "forms": [
+      "הזמנה"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "בקשה מאדם להגיע למקום או להשתתף בפעילות.",
+    "example": "קיבלתי הזמנה לארוחת ערב.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-05-target-2",
+    "language": "he",
+    "lemma": "להצטרף",
+    "forms": [
+      "להצטרף"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "לבוא ולהיות חלק מקבוצה או מפעילות שכבר קיימת.",
+    "example": "אפשר להצטרף לטיול גם בלי להכיר את המשתתפים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-05-target-3",
+    "language": "he",
+    "lemma": "מבוכה",
+    "forms": [
+      "מבוכה"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "תחושת אי־נוחות במצב שבו לא ברור כיצד להתנהג או מה לומר.",
+    "example": "הוא חייך במבוכה כששכח את שמה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-05-target-4",
+    "language": "he",
+    "lemma": "להתבייש",
+    "forms": [
+      "להתבייש",
+      "התבייש"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הרגיש לא נוח או חשש ממה שאחרים יחשבו עליו.",
+    "example": "הוא התבייש לשאול, אבל בסוף הרים את היד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-05-target-5",
+    "language": "he",
+    "lemma": "להתכוון",
+    "forms": [
+      "להתכוון",
+      "התכוון"
+    ],
+    "level": "gimel",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "רצה או תכנן לעשות משהו.",
+    "example": "הוא התכוון להתקשר אליי אחרי העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-05-target-1",
+    "language": "he",
+    "lemma": "טופס",
+    "forms": [
+      "טופס",
+      "הטופס"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "מסמך עם מקומות קבועים למילוי פרטים.",
+    "example": "מילאנו טופס הרשמה לקורס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-05-target-2",
+    "language": "he",
+    "lemma": "חתימה",
+    "forms": [
+      "חתימה"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "כתיבת שם או סימן אישי כדי לאשר מסמך.",
+    "example": "בסוף הטופס נדרשת חתימה של אחד ההורים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-05-target-3",
+    "language": "he",
+    "lemma": "טיול",
+    "forms": [
+      "טיול",
+      "לטיול"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "יציאה להליכה או לנסיעה לשם הנאה והיכרות עם מקום.",
+    "example": "יצאנו לטיול קצר ליד הנחל.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-05-target-4",
+    "language": "he",
+    "lemma": "רשות",
+    "forms": [
+      "רשות"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הסכמה של מישהו לכך שאפשר לעשות דבר מסוים.",
+    "example": "ביקשתי רשות להשתמש במחשב שלו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-05-target-5",
+    "language": "he",
+    "lemma": "אישור",
+    "forms": [
+      "אישור"
+    ],
+    "level": "gimel",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הודעה שמשהו נכון, מתקבל או מותר.",
+    "example": "קיבלתי אישור שהמסמך הגיע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-05-target-1",
+    "language": "he",
+    "lemma": "סידור",
+    "forms": [
+      "סידור"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "ספר המכיל תפילות לפי סדר אמירתן.",
+    "example": "הוא פתח את הסידור בעמוד שסומן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-05-target-2",
+    "language": "he",
+    "lemma": "מדף",
+    "forms": [
+      "מדף"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "משטח שמניחים עליו ספרים או חפצים.",
+    "example": "החזרתי את הספר למדף העליון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-05-target-3",
+    "language": "he",
+    "lemma": "השאלה",
+    "forms": [
+      "השאלה"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "נתינת חפץ לשימוש זמני, בתנאי שיוחזר.",
+    "example": "הספרייה מאפשרת השאלה של ספרים לשבועיים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-05-target-4",
+    "language": "he",
+    "lemma": "מנהג",
+    "forms": [
+      "מנהג",
+      "המנהגים"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "דרכים שבהן אנשים רגילים לפעול במשפחה או בקבוצה שלהם.",
+    "example": "המנהגים במשפחה שלי שונים מעט משלך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-05-target-5",
+    "language": "he",
+    "lemma": "לברר",
+    "forms": [
+      "לברר"
+    ],
+    "level": "gimel",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "לשאול ולבדוק כדי לדעת מה נכון או מה קרה.",
+    "example": "אני רוצה לברר באיזו שעה מתחילה הפגישה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-05-target-1",
+    "language": "he",
+    "lemma": "מנוי",
+    "forms": [
+      "מנוי"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הסכם שמאפשר להשתמש בשירות במשך תקופה או באופן קבוע.",
+    "example": "קניתי מנוי חודשי לבריכה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-05-target-2",
+    "language": "he",
+    "lemma": "מלתחה",
+    "forms": [
+      "מלתחה",
+      "המלתחה"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "חדר שבו מחליפים בגדים, למשל בבריכה.",
+    "example": "השארתי את התיק בארונית במלתחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-05-target-3",
+    "language": "he",
+    "lemma": "משקפת",
+    "forms": [
+      "משקפת"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "אביזר שמרכיבים על העיניים כדי לראות במים ולהגן עליהן בזמן שחייה.",
+    "example": "לפני שנכנסתי לבריכה הידקתי את המשקפת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-05-target-4",
+    "language": "he",
+    "lemma": "קצב",
+    "forms": [
+      "קצב"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "המהירות שבה עושים פעולה או שבה משהו קורה.",
+    "example": "רצנו בקצב שאפשר לנו גם לדבר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-05-target-5",
+    "language": "he",
+    "lemma": "כאב",
+    "forms": [
+      "כאב",
+      "לכאב"
+    ],
+    "level": "gimel",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הרגשה לא נעימה בגוף כשמשהו נפגע או לא בסדר.",
+    "example": "הרגשתי כאב ברגל והפסקתי לרוץ.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-05-target-1",
+    "language": "he",
+    "lemma": "מיקרופון",
+    "forms": [
+      "מיקרופון",
+      "במיקרופון"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "מכשיר שקולט קול לצורך שידור, הגברה או הקלטה.",
+    "example": "בדקנו שהמיקרופון פועל לפני השיחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-05-target-2",
+    "language": "he",
+    "lemma": "רמקול",
+    "forms": [
+      "רמקול",
+      "הרמקול"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "מכשיר שמשמיע קול ממחשב, מטלפון או ממערכת שמע.",
+    "example": "הנמכתי את עוצמת הרמקול.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-05-target-3",
+    "language": "he",
+    "lemma": "הרשאה",
+    "forms": [
+      "הרשאה"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "רשות לבצע פעולה או להשתמש במידע או במערכת.",
+    "example": "התוכנה ביקשה הרשאה להשתמש במצלמה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-05-target-4",
+    "language": "he",
+    "lemma": "להתחבר",
+    "forms": [
+      "להתחבר"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "להיכנס לחשבון במחשב או בטלפון בעזרת פרטים אישיים.",
+    "example": "צריך להתחבר לחשבון כדי לראות את התמונות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-05-target-5",
+    "language": "he",
+    "lemma": "הגדרות",
+    "forms": [
+      "הגדרות",
+      "ההגדרות"
+    ],
+    "level": "gimel",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "האפשרויות שבהן בוחרים איך מכשיר או תוכנה יעבדו.",
+    "example": "פתחתי את ההגדרות ושיניתי את השפה לעברית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-05-target-1",
+    "language": "he",
+    "lemma": "משמרת",
+    "forms": [
+      "משמרת",
+      "המשמרת"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "פרק זמן שבו עובד או צוות אחראים לעבודה במקום מסוים.",
+    "example": "המשמרת שלי מתחילה בשש בבוקר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-05-target-2",
+    "language": "he",
+    "lemma": "הפסקה",
+    "forms": [
+      "הפסקה",
+      "להפסקה"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "זמן שבו מפסיקים פעילות כדי לנוח או לעשות משהו אחר.",
+    "example": "יצאנו להפסקה קצרה אחרי הישיבה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-05-target-3",
+    "language": "he",
+    "lemma": "קבלה",
+    "forms": [
+      "קבלה"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "מסמך שמאשר ששולם כסף עבור מוצר או שירות.",
+    "example": "שמרתי את הקבלה כדי שאוכל להחזיר את המוצר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-05-target-4",
+    "language": "he",
+    "lemma": "הערה",
+    "forms": [
+      "הערה",
+      "הערות"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "דבר קצר שכותבים או אומרים כדי לזכור, להסביר או לתקן.",
+    "example": "כתבתי הערות בזמן הפגישה כדי לא לשכוח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-05-target-5",
+    "language": "he",
+    "lemma": "משימה",
+    "forms": [
+      "משימה",
+      "המשימה",
+      "שהמשימה"
+    ],
+    "level": "gimel",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "עבודה או פעולה שצריך לעשות.",
+    "example": "המשימה שלי היא להכין את הרשימה עד מחר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-06-target-1",
+    "language": "he",
+    "lemma": "קבלה",
+    "forms": [
+      "קבלה",
+      "הקבלה"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מסמך שמאשר ששולם כסף עבור מוצר או שירות.",
+    "example": "שמרתי את הקבלה כדי שאוכל להחזיר את המוצר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-06-target-2",
+    "language": "he",
+    "lemma": "אחריות",
+    "forms": [
+      "אחריות",
+      "האחריות"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "חובה לדאוג לדבר ולטפל בו; בקניית מוצר, גם התחייבות לטפל בתקלות לפי תנאים שנקבעו.",
+    "example": "בדקתי אם התקלה מכוסה במסגרת האחריות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-06-target-3",
+    "language": "he",
+    "lemma": "החזר",
+    "forms": [
+      "החזר"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "כסף או דבר אחר שנותנים בחזרה למי ששילם או מסר אותו.",
+    "example": "קיבלתי החזר כספי על הכרטיס שבוטל.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-06-target-4",
+    "language": "he",
+    "lemma": "סעיף",
+    "forms": [
+      "סעיף"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "חלק קטן במסמך שעוסק בעניין אחד.",
+    "example": "בסעיף הזה כתוב מתי צריך לשלם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-06-target-5",
+    "language": "he",
+    "lemma": "ענייני",
+    "forms": [
+      "ענייני",
+      "עניינית"
+    ],
+    "level": "dalet",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "קשור לנושא עצמו ולא לדברים אחרים.",
+    "example": "השיחה הייתה עניינית, ומצאנו פתרון מהר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-06-target-1",
+    "language": "he",
+    "lemma": "תחזית",
+    "forms": [
+      "תחזית"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הערכה של מה שצפוי לקרות בעתיד על סמך מידע קיים.",
+    "example": "לפי התחזית צפוי גשם מחר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-06-target-2",
+    "language": "he",
+    "lemma": "שיטפון",
+    "forms": [
+      "שיטפון"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "זרימה חזקה ומהירה של מים שמכסה שטח או ממלאת נחל.",
+    "example": "השביל נסגר בגלל סכנת שיטפון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-06-target-3",
+    "language": "he",
+    "lemma": "שילוט",
+    "forms": [
+      "שילוט"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "שלטים שמוסרים מידע, הוראות או אזהרות במקום מסוים.",
+    "example": "השילוט בתחנה עזר לנו למצוא את היציאה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-06-target-4",
+    "language": "he",
+    "lemma": "מסלול",
+    "forms": [
+      "מסלול"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "דרך מתוכננת שבה הולכים או נוסעים.",
+    "example": "בחרנו מסלול קצר ליד הים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-06-target-5",
+    "language": "he",
+    "lemma": "בטיחות",
+    "forms": [
+      "בטיחות",
+      "הבטיחות"
+    ],
+    "level": "dalet",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "שמירה על אנשים כדי שלא ייפגעו או ייכנסו לסכנה.",
+    "example": "הבטיחות חשובה יותר מסיום הטיול בזמן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-06-target-1",
+    "language": "he",
+    "lemma": "שותף",
+    "forms": [
+      "שותף",
+      "השותף"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "אדם שחולק עם אחר מקום, פעילות או אחריות.",
+    "example": "השותף שלי לדירה עובד בלילות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-06-target-2",
+    "language": "he",
+    "lemma": "תיאום",
+    "forms": [
+      "תיאום"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "קביעת פרטים יחד כדי שתוכניות ופעולות יתאימו זו לזו.",
+    "example": "הביקור דורש תיאום מראש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-06-target-3",
+    "language": "he",
+    "lemma": "התחשבות",
+    "forms": [
+      "התחשבות"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "מתן מקום לצרכים ולרגשות של אחרים כשפועלים או מחליטים.",
+    "example": "הנמכת המוזיקה הייתה ביטוי להתחשבות בשכנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-06-target-4",
+    "language": "he",
+    "lemma": "גבול",
+    "forms": [
+      "גבול"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "קו או כלל שמראה עד איפה אפשר להגיע ומה לא מתאים לנו.",
+    "example": "היא הציבה גבול וביקשה שלא יתקשרו אחרי עשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-06-target-5",
+    "language": "he",
+    "lemma": "סירוב",
+    "forms": [
+      "סירוב"
+    ],
+    "level": "dalet",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "תשובה שבה אומרים שלא רוצים או לא מסכימים לעשות משהו.",
+    "example": "קיבלתי את הסירוב שלה בלי לכעוס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-06-target-1",
+    "language": "he",
+    "lemma": "מחנכת",
+    "forms": [
+      "מחנכת",
+      "המחנכת"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "מורה האחראית לליווי כיתה ולקשר עם תלמידיה והוריהם.",
+    "example": "המחנכת הזמינה את ההורים לשיחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-06-target-2",
+    "language": "he",
+    "lemma": "השתתפות",
+    "forms": [
+      "השתתפות"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לקיחת חלק בפעילות או באירוע.",
+    "example": "ההשתתפות בדיון פתוחה לכל חברי הקבוצה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-06-target-3",
+    "language": "he",
+    "lemma": "התקדמות",
+    "forms": [
+      "התקדמות"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "שינוי לכיוון מטרה או מצב טוב יותר.",
+    "example": "אחרי חודש ראינו התקדמות בקריאה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-06-target-4",
+    "language": "he",
+    "lemma": "חלוקה",
+    "forms": [
+      "חלוקה"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "הפרדה של דבר לחלקים או נתינת חלק לכל אדם.",
+    "example": "עשינו חלוקה של העבודה בין חברי הצוות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-06-target-5",
+    "language": "he",
+    "lemma": "פנוי",
+    "forms": [
+      "פנוי"
+    ],
+    "level": "dalet",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לא עסוק ולכן יכול לעשות משהו אחר.",
+    "example": "אני פנוי מחר בערב ואוכל לעזור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-06-target-1",
+    "language": "he",
+    "lemma": "סכך",
+    "forms": [
+      "סכך",
+      "הסכך"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "חומר מן הצומח שמונח על גג הסוכה לפי כללי החג.",
+    "example": "הנחנו סכך מעל המסגרת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-06-target-2",
+    "language": "he",
+    "lemma": "קישוט",
+    "forms": [
+      "קישוט"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "דבר שמוסיפים כדי לייפות מקום או חפץ.",
+    "example": "הילדה הכינה קישוט צבעוני לסוכה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-06-target-3",
+    "language": "he",
+    "lemma": "יציבות",
+    "forms": [
+      "יציבות",
+      "היציבות"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "היכולת להישאר במצב קבוע בלי להתנדנד, ליפול או להשתנות בקלות.",
+    "example": "בדקנו את יציבות השולחן לפני שהנחנו עליו כלים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-06-target-4",
+    "language": "he",
+    "lemma": "מתנדב",
+    "forms": [
+      "מתנדב",
+      "מתנדבים"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "אדם שבוחר לעזור או לעבוד בלי לקבל שכר.",
+    "example": "מתנדבים הגיעו לארוז אוכל למשפחות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-06-target-5",
+    "language": "he",
+    "lemma": "איסוף",
+    "forms": [
+      "איסוף"
+    ],
+    "level": "dalet",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "לקיחה של דברים ממקום מסוים או הבאתם למקום אחד.",
+    "example": "שעת האיסוף של החבילות היא ארבע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-06-target-1",
+    "language": "he",
+    "lemma": "שופט",
+    "forms": [
+      "שופט",
+      "השופט"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "אדם שמפקח על משחק ומחליט אם המשתתפים פעלו לפי הכללים.",
+    "example": "השופט שרק בסיום המשחק.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-06-target-2",
+    "language": "he",
+    "lemma": "ערעור",
+    "forms": [
+      "ערעור",
+      "שהערעור"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "בקשה לבדוק מחדש החלטה ולשנות אותה.",
+    "example": "הקבוצה הגישה ערעור על התוצאה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-06-target-3",
+    "language": "he",
+    "lemma": "תקנון",
+    "forms": [
+      "תקנון",
+      "התקנון"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "מסמך שמפרט את הכללים של ארגון או פעילות.",
+    "example": "קראנו את התקנון לפני שנרשמנו לתחרות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-06-target-4",
+    "language": "he",
+    "lemma": "פיגור",
+    "forms": [
+      "פיגור",
+      "בפיגור"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו יש פחות נקודות, או שההתקדמות איטית מהנדרש.",
+    "example": "הקבוצה שלנו הייתה בפיגור של שתי נקודות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-06-target-5",
+    "language": "he",
+    "lemma": "זריקה",
+    "forms": [
+      "זריקה",
+      "הזריקה",
+      "שהזריקה"
+    ],
+    "level": "dalet",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "שליחת כדור או חפץ מהיד לאוויר.",
+    "example": "הזריקה שלה לסל הייתה מדויקת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-06-target-1",
+    "language": "he",
+    "lemma": "פרסום",
+    "forms": [
+      "פרסום",
+      "לפרסום"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "העברת מידע או תוכן לקהל.",
+    "example": "ביקשנו רשות לפני פרסום התמונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-06-target-2",
+    "language": "he",
+    "lemma": "הסכמה",
+    "forms": [
+      "הסכמה"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "קבלה של הצעה או מתן רשות לדבר מסוים.",
+    "example": "לא צילמנו איש בלי הסכמה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-06-target-3",
+    "language": "he",
+    "lemma": "להסיר",
+    "forms": [
+      "להסיר"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "להוריד או להוציא דבר ממקום שבו הוא נמצא.",
+    "example": "ביקשתי להסיר את התמונה מן האתר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-06-target-4",
+    "language": "he",
+    "lemma": "פרטיות",
+    "forms": [
+      "פרטיות",
+      "בפרטיות"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "האפשרות לשמור דברים אישיים בלי שאחרים ידעו או יראו אותם.",
+    "example": "חשוב לשמור על פרטיות ולא לפרסם תמונה בלי רשות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-06-target-5",
+    "language": "he",
+    "lemma": "התראה",
+    "forms": [
+      "התראה"
+    ],
+    "level": "dalet",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "הודעה שמושכת תשומת לב לדבר שקרה או עלול לקרות.",
+    "example": "קיבלתי התראה שהסוללה עומדת להיגמר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-06-target-1",
+    "language": "he",
+    "lemma": "ניסיון",
+    "forms": [
+      "ניסיון"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "ידע ויכולת שנרכשו מתוך עשייה לאורך זמן.",
+    "example": "יש לה ניסיון בעבודה עם ילדים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-06-target-2",
+    "language": "he",
+    "lemma": "מועמדת",
+    "forms": [
+      "מועמדת",
+      "כמועמדת"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "אישה שמבקשת להתקבל לתפקיד או שנשקלת האפשרות לבחור בה.",
+    "example": "המועמדת נשאלה על עבודתה הקודמת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-06-target-3",
+    "language": "he",
+    "lemma": "הכשרה",
+    "forms": [
+      "הכשרה"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "לימוד ותרגול שנועדו להכין אדם לתפקיד או לפעילות.",
+    "example": "העובדים עברו הכשרה לפני השימוש במכשיר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-06-target-4",
+    "language": "he",
+    "lemma": "מועד",
+    "forms": [
+      "מועד"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "זמן שנקבע מראש לדבר מסוים.",
+    "example": "מועד הפגישה הוא יום שני בשעה עשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-06-target-5",
+    "language": "he",
+    "lemma": "ציפייה",
+    "forms": [
+      "ציפייה",
+      "ציפיות"
+    ],
+    "level": "dalet",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "מחשבה או תקווה שמשהו יקרה, או דרישה ממישהו.",
+    "example": "דיברנו על ציפיות כדי להבין מה כל אחד צריך.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-07-target-1",
+    "language": "he",
+    "lemma": "זכאות",
+    "forms": [
+      "זכאות"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "עמידה בתנאים שמקנים זכות לקבל שירות, תשלום או הטבה.",
+    "example": "בדקתי את הזכאות שלי להנחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-07-target-2",
+    "language": "he",
+    "lemma": "אסמכתה",
+    "forms": [
+      "אסמכתה"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מסמך או מקור שמוכיחים טענה או מאשרים פרט.",
+    "example": "יש לצרף אסמכתה לתשלום.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-07-target-3",
+    "language": "he",
+    "lemma": "בירוקרטיה",
+    "forms": [
+      "בירוקרטיה",
+      "הבירוקרטיה"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "מערכת של נהלים, טפסים ושלבי טיפול בארגונים ובמוסדות.",
+    "example": "הבירוקרטיה הקשתה על הגשת הבקשה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-07-target-4",
+    "language": "he",
+    "lemma": "לצרף",
+    "forms": [
+      "לצרף",
+      "צירף"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "הוסיף דבר אחד לדבר אחר או שלח אותו יחד איתו.",
+    "example": "הוא צירף תמונה להודעה ששלח.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-07-target-5",
+    "language": "he",
+    "lemma": "מעקב",
+    "forms": [
+      "מעקב"
+    ],
+    "level": "hei",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "בדיקה חוזרת כדי לדעת מה קורה ואם יש שינוי.",
+    "example": "אני עושה מעקב אחרי הבקשה ששלחתי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-07-target-1",
+    "language": "he",
+    "lemma": "מורשת",
+    "forms": [
+      "מורשת"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "ידע, יצירות, מנהגים וערכים שעוברים מן העבר לדורות הבאים.",
+    "example": "המוזיאון מציג את המורשת של הקהילה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-07-target-2",
+    "language": "he",
+    "lemma": "שימור",
+    "forms": [
+      "שימור"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "פעולות שנועדו להגן על דבר קיים ולמנוע את אובדנו או הריסתו.",
+    "example": "עבודות שימור הצילו את המבנה הישן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-07-target-3",
+    "language": "he",
+    "lemma": "עדות",
+    "forms": [
+      "עדות"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "דברים או סימנים שמוסרים מידע על מה שקרה.",
+    "example": "הצילום הוא עדות למראה הרחוב בעבר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-07-target-4",
+    "language": "he",
+    "lemma": "פער",
+    "forms": [
+      "פער",
+      "הפער"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "הבדל בין שני דברים או בין מה שרצינו למה שקרה.",
+    "example": "הפער בין המחיר הישן לחדש גדול מאוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-07-target-5",
+    "language": "he",
+    "lemma": "לתעד",
+    "forms": [
+      "לתעד"
+    ],
+    "level": "hei",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "לכתוב, לצלם או להקליט כדי לשמור מידע על משהו.",
+    "example": "רצינו לתעד את הסיפורים של סבא.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-07-target-1",
+    "language": "he",
+    "lemma": "אמון",
+    "forms": [
+      "אמון",
+      "האמון"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "ביטחון שאפשר לסמוך על אדם או על גוף.",
+    "example": "נדרש זמן לבנות מחדש אמון שנפגע.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-07-target-2",
+    "language": "he",
+    "lemma": "חשיפה",
+    "forms": [
+      "חשיפה",
+      "החשיפה"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הפיכת דבר שהיה פרטי או נסתר לגלוי לאחרים.",
+    "example": "החשיפה של פרטי השיחה פגעה בה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-07-target-3",
+    "language": "he",
+    "lemma": "כוונה",
+    "forms": [
+      "כוונה"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "המטרה שאדם רוצה להשיג או הדבר שהוא מתכנן לעשות.",
+    "example": "הכוונה הייתה לעזור, אבל התוצאה הייתה שונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-07-target-4",
+    "language": "he",
+    "lemma": "אכפתיות",
+    "forms": [
+      "אכפתיות",
+      "באכפתיות"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "יחס שמראה שחשוב לנו מה קורה לאדם אחר.",
+    "example": "הוא הראה אכפתיות ושאל אם אני צריך עזרה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-07-target-5",
+    "language": "he",
+    "lemma": "הבהרה",
+    "forms": [
+      "הבהרה"
+    ],
+    "level": "hei",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "הסבר נוסף שעוזר להבין דבר שלא היה ברור.",
+    "example": "ביקשתי הבהרה לגבי השאלה האחרונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-07-target-1",
+    "language": "he",
+    "lemma": "השמטה",
+    "forms": [
+      "השמטה",
+      "ההשמטה"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "אי־הכללה או הסרה של פרט מתוך טקסט, רשימה או תיאור.",
+    "example": "השמטה של התאריך שינתה את הבנת הידיעה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-07-target-2",
+    "language": "he",
+    "lemma": "גרסה",
+    "forms": [
+      "גרסה"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "אחת מכמה צורות או דרכים שבהן דבר מופיע או מסופר.",
+    "example": "שמענו גרסה אחרת של הסיפור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-07-target-3",
+    "language": "he",
+    "lemma": "פיוס",
+    "forms": [
+      "פיוס",
+      "לפיוס"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "שיפור היחסים לאחר ריב או פגיעה.",
+    "example": "השיחה הייתה צעד ראשון לקראת פיוס.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-07-target-4",
+    "language": "he",
+    "lemma": "זיכרון",
+    "forms": [
+      "זיכרון",
+      "זיכרונות"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "דברים מהעבר שנשארים במחשבה שלנו.",
+    "example": "יש לי זיכרונות נעימים מהבית הישן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-07-target-5",
+    "language": "he",
+    "lemma": "לתעד",
+    "forms": [
+      "לתעד"
+    ],
+    "level": "hei",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "לכתוב, לצלם או להקליט כדי לשמור מידע על משהו.",
+    "example": "רצינו לתעד את הסיפורים של סבא.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-07-target-1",
+    "language": "he",
+    "lemma": "אירוח",
+    "forms": [
+      "אירוח"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "קבלה של אנשים בבית או במקום אחר ודאגה להם במהלך הביקור.",
+    "example": "אירוח של קבוצה גדולה דורש הכנה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-07-target-2",
+    "language": "he",
+    "lemma": "הקפדה",
+    "forms": [
+      "הקפדה",
+      "ההקפדה"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "שמירה מדויקת על כלל או על דרך פעולה.",
+    "example": "הקפדה על הפרטים מנעה טעויות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-07-target-3",
+    "language": "he",
+    "lemma": "מגוון",
+    "forms": [
+      "מגוון"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "קבוצה של דברים מסוגים שונים.",
+    "example": "בתפריט יש מגוון מנות ללא בשר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-07-target-4",
+    "language": "he",
+    "lemma": "מסורת",
+    "forms": [
+      "מסורת"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מנהגים, סיפורים וידע שעוברים מאנשים מבוגרים לדורות הבאים.",
+    "example": "זאת מסורת משפחתית שאנחנו רוצים לשמור.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-07-target-5",
+    "language": "he",
+    "lemma": "הבחנה",
+    "forms": [
+      "הבחנה"
+    ],
+    "level": "hei",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "הבנת ההבדל בין דברים שנראים דומים.",
+    "example": "יש הבחנה בין ביקורת על רעיון לבין פגיעה באדם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-07-target-1",
+    "language": "he",
+    "lemma": "התמדה",
+    "forms": [
+      "התמדה"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "המשך פעולה לאורך זמן גם כשנדרש מאמץ.",
+    "example": "התמדה בלימוד עזרה לה להשתפר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-07-target-2",
+    "language": "he",
+    "lemma": "השוואה",
+    "forms": [
+      "השוואה"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "בדיקה של דמיון והבדל בין דברים.",
+    "example": "עשינו השוואה בין שתי הצעות המחיר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-07-target-3",
+    "language": "he",
+    "lemma": "התאמה",
+    "forms": [
+      "התאמה"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "שינוי שנועד לגרום לדבר להתאים לצורך או למצב.",
+    "example": "נעשתה התאמה של התוכנית לשעות העבודה שלה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-07-target-4",
+    "language": "he",
+    "lemma": "מדד",
+    "forms": [
+      "מדד",
+      "מדדים",
+      "המדדים"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "דברים שבודקים או מודדים כדי לדעת מה המצב ואם יש שינוי.",
+    "example": "בחרנו מדדים שיעזרו לנו לבדוק את ההתקדמות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-07-target-5",
+    "language": "he",
+    "lemma": "תסכול",
+    "forms": [
+      "תסכול"
+    ],
+    "level": "hei",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הרגשה קשה כשמנסים לעשות משהו ולא מצליחים כמו שרוצים.",
+    "example": "הוא הרגיש תסכול כשלא הצליח לסיים את המשימה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-07-target-1",
+    "language": "he",
+    "lemma": "מקור",
+    "forms": [
+      "מקור",
+      "במקור"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "האדם, המסמך או המקום שמהם התקבל מידע.",
+    "example": "כדאי לבדוק את מקור הידיעה לפני שמפיצים אותה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-07-target-2",
+    "language": "he",
+    "lemma": "אימות",
+    "forms": [
+      "אימות"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "בדיקה שמידע נכון או שדבר אמיתי.",
+    "example": "הפרסום נדחה עד לאימות הפרטים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-07-target-3",
+    "language": "he",
+    "lemma": "הפצה",
+    "forms": [
+      "הפצה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "העברה של מידע או חפצים לאנשים רבים.",
+    "example": "הפצה של הודעה שגויה עלולה ליצור בלבול.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-07-target-4",
+    "language": "he",
+    "lemma": "הטיה",
+    "forms": [
+      "הטיה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "נטייה להעדיף צד או אפשרות מסוימים באופן שאינו הוגן.",
+    "example": "הם בדקו אם יש הטיה בדרך שבה המערכת בוחרת עובדים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-07-target-5",
+    "language": "he",
+    "lemma": "בקרה",
+    "forms": [
+      "בקרה"
+    ],
+    "level": "hei",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "בדיקה קבועה שהעבודה נעשית נכון ושאין טעויות.",
+    "example": "הוספנו בקרה כדי למצוא בעיות בזמן.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-07-target-1",
+    "language": "he",
+    "lemma": "פרוטוקול",
+    "forms": [
+      "פרוטוקול",
+      "בפרוטוקול"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "רישום מסודר של הדברים שנאמרו וההחלטות שהתקבלו בישיבה.",
+    "example": "ההחלטה מופיעה בפרוטוקול הישיבה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-07-target-2",
+    "language": "he",
+    "lemma": "סמכות",
+    "forms": [
+      "סמכות"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "זכות או כוח לקבל החלטות ולתת הוראות בתחום מסוים.",
+    "example": "רק למנהלת יש סמכות לאשר את ההוצאה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-07-target-3",
+    "language": "he",
+    "lemma": "הסכמה",
+    "forms": [
+      "הסכמה"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "קבלה של הצעה או מתן רשות לדבר מסוים.",
+    "example": "לא צילמנו איש בלי הסכמה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-07-target-4",
+    "language": "he",
+    "lemma": "משוב",
+    "forms": [
+      "משוב",
+      "המשוב"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "תגובה על עבודה או פעולה, שעוזרת להבין מה טוב ומה אפשר לשפר.",
+    "example": "המשוב שקיבלתי עזר לי לשפר את העבודה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-07-target-5",
+    "language": "he",
+    "lemma": "יעד",
+    "forms": [
+      "יעד",
+      "היעדים"
+    ],
+    "level": "hei",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "תוצאה שרוצים להגיע אליה.",
+    "example": "הצלחנו להגיע לכל היעדים שקבענו לחודש הזה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-08-target-1",
+    "language": "he",
+    "lemma": "היתכנות",
+    "forms": [
+      "היתכנות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "האפשרות לבצע תוכנית בפועל בתנאים הקיימים.",
+    "example": "נבדקת היתכנות של קו תחבורה חדש.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-08-target-2",
+    "language": "he",
+    "lemma": "מידתיות",
+    "forms": [
+      "מידתיות",
+      "המידתיות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "יחס סביר בין היקף הפעולה או הפגיעה לבין המטרה שמבקשים להשיג.",
+    "example": "הוועדה בחנה את מידתיות ההגבלה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-08-target-3",
+    "language": "he",
+    "lemma": "פיילוט",
+    "forms": [
+      "פיילוט"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "ניסיון בהיקף מוגבל שבוחן תוכנית לפני שמרחיבים אותה.",
+    "example": "העירייה הפעילה פיילוט בשני רחובות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-08-target-4",
+    "language": "he",
+    "lemma": "נגישות",
+    "forms": [
+      "נגישות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "האפשרות להגיע למקום או להשתמש בשירות, גם לאנשים עם מגבלות שונות.",
+    "example": "הוספת מעלית שיפרה את הנגישות לבניין.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-daily-life-08-target-5",
+    "language": "he",
+    "lemma": "חלופה",
+    "forms": [
+      "חלופה",
+      "חלופות"
+    ],
+    "level": "vav",
+    "topic": "daily-life",
+    "partOfSpeech": "other",
+    "definition": "אפשרויות שיכולות לבוא במקום האפשרות שנבחרה או הוצעה.",
+    "example": "בדקנו כמה חלופות לפני שהזמנו את הציוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-08-target-1",
+    "language": "he",
+    "lemma": "קיימות",
+    "forms": [
+      "קיימות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "דרך פעולה שמבקשת לתת מענה לצרכים בהווה תוך שמירה על משאבים ותנאים לעתיד.",
+    "example": "התוכנית משלבת שיקולים של קיימות בתכנון העיר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-08-target-2",
+    "language": "he",
+    "lemma": "טביעת רגל פחמנית",
+    "forms": [
+      "טביעת רגל פחמנית",
+      "טביעת"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "בצירוף ״טביעת רגל פחמנית״: מדד לכמות גזי החממה הקשורה לפעילות מסוימת.",
+    "example": "בדקנו כיצד לצמצם את טביעת הרגל הפחמנית של הנסיעה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-08-target-3",
+    "language": "he",
+    "lemma": "שיווק",
+    "forms": [
+      "שיווק"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "פעולות שנועדו לעודד עניין במוצר או בשירות ואת רכישתו.",
+    "example": "המסמך נכתב לצורכי שיווק ולא כמחקר עצמאי.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-08-target-4",
+    "language": "he",
+    "lemma": "תשתית",
+    "forms": [
+      "תשתית",
+      "תשתיות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "מערכות בסיסיות שמאפשרות למקום לפעול, כגון מים, חשמל ותחבורה.",
+    "example": "השכונה החדשה זקוקה לתשתיות תחבורה טובות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-travel-08-target-5",
+    "language": "he",
+    "lemma": "השלכה",
+    "forms": [
+      "השלכה",
+      "השלכות"
+    ],
+    "level": "vav",
+    "topic": "travel",
+    "partOfSpeech": "other",
+    "definition": "תוצאות והשפעות של פעולה או החלטה.",
+    "example": "לפני השינוי צריך לבדוק את ההשלכות על התושבים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-08-target-1",
+    "language": "he",
+    "lemma": "פטרונות",
+    "forms": [
+      "פטרונות",
+      "כפטרונות"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "יחס שבו אדם מחליט עבור אחר מתוך הנחה שהוא יודע טוב ממנו מה נכון לו.",
+    "example": "היא חשה שהעצה נאמרה מתוך פטרונות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-08-target-2",
+    "language": "he",
+    "lemma": "אוטונומיה",
+    "forms": [
+      "אוטונומיה",
+      "האוטונומיה"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "יכולת וזכות לנהל עניינים ולקבל החלטות באופן עצמאי.",
+    "example": "הסיוע צריך לכבד את האוטונומיה של האדם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-08-target-3",
+    "language": "he",
+    "lemma": "תיווך",
+    "forms": [
+      "תיווך"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "פעולה של גורם נוסף שמסייע לתקשורת או להסכמה בין צדדים.",
+    "example": "הם ביקשו תיווך כדי לחדש את השיחה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-08-target-4",
+    "language": "he",
+    "lemma": "הדדיות",
+    "forms": [
+      "הדדיות",
+      "ובהדדיות"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "קשר שבו היחס, העזרה או ההשפעה פועלים לשני הכיוונים.",
+    "example": "הדדיות בחברות אינה מחייבת לספור כל שיחת טלפון.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-relationships-08-target-5",
+    "language": "he",
+    "lemma": "לייחס",
+    "forms": [
+      "לייחס"
+    ],
+    "level": "vav",
+    "topic": "relationships",
+    "partOfSpeech": "other",
+    "definition": "לקשור תכונה, כוונה או תוצאה לאדם או לגורם מסוים.",
+    "example": "אין לייחס כל שתיקה לחוסר עניין.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-08-target-1",
+    "language": "he",
+    "lemma": "כשירות",
+    "forms": [
+      "כשירות"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "יכולת או התאמה לבצע פעולה או למלא תפקיד, ולעיתים מעמד שנקבע לפי כללים מקצועיים או משפטיים.",
+    "example": "הבדיקה עסקה בכשירות לקבל החלטה מסוימת.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-08-target-2",
+    "language": "he",
+    "lemma": "ייפוי כוח",
+    "forms": [
+      "ייפוי כוח",
+      "ייפוי"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "בצירוף ״ייפוי כוח״: מתן סמכות לאדם לפעול בשם אדם אחר בעניינים מוגדרים.",
+    "example": "היא חתמה על ייפוי כוח לאחר שקיבלה הסבר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-08-target-3",
+    "language": "he",
+    "lemma": "העדפה",
+    "forms": [
+      "העדפה"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "בחירה בדבר אחד כרצוי יותר מדבר אחר.",
+    "example": "הוא הביע העדפה להישאר בביתו.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-08-target-4",
+    "language": "he",
+    "lemma": "ליישב",
+    "forms": [
+      "ליישב"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "למצוא דרך לפתור מחלוקת או להתאים בין דברים שנראים סותרים.",
+    "example": "המגשרת עזרה ליישב את המחלוקת בין השכנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-family-08-target-5",
+    "language": "he",
+    "lemma": "הסדר",
+    "forms": [
+      "הסדר",
+      "ההסדר"
+    ],
+    "level": "vav",
+    "topic": "family",
+    "partOfSpeech": "other",
+    "definition": "תנאים מוסכמים שמארגנים עניין או פותרים קושי.",
+    "example": "הגענו להסדר חדש לגבי התשלומים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-08-target-1",
+    "language": "he",
+    "lemma": "קאנון",
+    "forms": [
+      "קאנון"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "קבוצת יצירות או טקסטים שנחשבים מרכזיים ובעלי מעמד מיוחד בתרבות או במסורת.",
+    "example": "הקורס דן גם ביצירות שאינן חלק מן הקאנון המקובל.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-08-target-2",
+    "language": "he",
+    "lemma": "עריכה",
+    "forms": [
+      "עריכה"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "בחירה, סידור ותיקון של חומר לקראת הצגתו או פרסומו.",
+    "example": "במהלך העריכה הוספו הסברים למקורות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-08-target-3",
+    "language": "he",
+    "lemma": "ייצוג",
+    "forms": [
+      "ייצוג"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "מתן מקום או ביטוי לאדם, לקבוצה או לעמדה במסגרת רחבה יותר.",
+    "example": "המשתתפים ביקשו ייצוג של קהילות נוספות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-08-target-4",
+    "language": "he",
+    "lemma": "נוסח",
+    "forms": [
+      "נוסח"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "הצורה המדויקת שבה מילים של טקסט או אמירה מסודרות.",
+    "example": "קראנו נוסח אחר של אותו פיוט.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-judaism-08-target-5",
+    "language": "he",
+    "lemma": "רציפות",
+    "forms": [
+      "רציפות"
+    ],
+    "level": "vav",
+    "topic": "judaism",
+    "partOfSpeech": "other",
+    "definition": "המשך של פעולה או קשר בלי הפסקות שמנתקות בין החלקים.",
+    "example": "המורה ניסתה לשמור על רציפות בלימוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-08-target-1",
+    "language": "he",
+    "lemma": "חסות",
+    "forms": [
+      "חסות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "תמיכה כספית או אחרת בפעילות, לעיתים בתמורה לפרסום נותן התמיכה.",
+    "example": "הקבוצה קיבלה חסות לרכישת ציוד.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-08-target-2",
+    "language": "he",
+    "lemma": "זיקה",
+    "forms": [
+      "זיקה"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "קשר או קרבה בין אנשים, מקומות או רעיונות.",
+    "example": "היא מרגישה זיקה חזקה לעיר שבה גדלה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-08-target-3",
+    "language": "he",
+    "lemma": "הדרה",
+    "forms": [
+      "הדרה",
+      "להדרה"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הרחקה או מניעת השתתפות של אדם או קבוצה.",
+    "example": "הכללים נועדו למנוע הדרה של מי שאינם יכולים לשלם.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-08-target-4",
+    "language": "he",
+    "lemma": "הישגיות",
+    "forms": [
+      "הישגיות",
+      "שהישגיות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "שאיפה להגיע להישגים גבוהים ולשפר תוצאות.",
+    "example": "המאמן שילב הישגיות עם דאגה לבריאות השחקנים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-sports-08-target-5",
+    "language": "he",
+    "lemma": "שקיפות",
+    "forms": [
+      "שקיפות",
+      "השקיפות"
+    ],
+    "level": "vav",
+    "topic": "sports",
+    "partOfSpeech": "other",
+    "definition": "הצגת מידע ושיקולים באופן שמאפשר לאחרים להבין ולבדוק אותם.",
+    "example": "פרסום התקציב נועד להגביר את השקיפות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-08-target-1",
+    "language": "he",
+    "lemma": "אנונימיות",
+    "forms": [
+      "אנונימיות"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "מצב שבו זהותו של אדם אינה גלויה או ידועה.",
+    "example": "המרואיינת ביקשה לשמור על אנונימיות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-08-target-2",
+    "language": "he",
+    "lemma": "הסרה",
+    "forms": [
+      "הסרה",
+      "שהסרה"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "הורדה או הוצאה של דבר ממקומו.",
+    "example": "התקבלה בקשה להסרה של מידע ישן מן האתר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-08-target-3",
+    "language": "he",
+    "lemma": "תיעוד",
+    "forms": [
+      "תיעוד",
+      "בתיעוד"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "שמירת מידע על דברים באמצעות כתיבה, צילום או הקלטה.",
+    "example": "הארכיון מאפשר תיעוד של חיי השכונה.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-08-target-4",
+    "language": "he",
+    "lemma": "מהימנות",
+    "forms": [
+      "מהימנות"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "המידה שבה אפשר לסמוך על מידע או על מקור כנכונים ומדויקים.",
+    "example": "בדקנו את מהימנות הידיעה לפני הפרסום.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-technology-08-target-5",
+    "language": "he",
+    "lemma": "לשמר",
+    "forms": [
+      "לשמר"
+    ],
+    "level": "vav",
+    "topic": "technology",
+    "partOfSpeech": "other",
+    "definition": "לפעול כדי שדבר ימשיך להתקיים או לא יאבד את תכונותיו.",
+    "example": "חשוב לשמר את המסמכים הישנים בתנאים מתאימים.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-08-target-1",
+    "language": "he",
+    "lemma": "תמריץ",
+    "forms": [
+      "תמריץ"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "דבר שמעודד אדם לפעול בדרך מסוימת.",
+    "example": "הבונוס יצר תמריץ לסיים את העבודה מהר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-08-target-2",
+    "language": "he",
+    "lemma": "תוקף",
+    "forms": [
+      "תוקף"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "המידה שבה מדד או טענה אכן בוחנים או מבססים את מה שהם אמורים לבחון או לבסס.",
+    "example": "החוקרים בדקו את תוקף המדד ביחס למטרת המחקר.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-08-target-3",
+    "language": "he",
+    "lemma": "תחלופה",
+    "forms": [
+      "תחלופה",
+      "בתחלופה"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "עזיבה והחלפה של אנשים או דברים לאורך זמן.",
+    "example": "תחלופה גבוהה של עובדים מקשה על שמירת הידע בצוות.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-08-target-4",
+    "language": "he",
+    "lemma": "תפוקה",
+    "forms": [
+      "תפוקה",
+      "שהתפוקה"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "כמות התוצרים או העבודה שהושלמה בזמן מסוים.",
+    "example": "המערכת החדשה הגדילה את התפוקה היומית.",
+    "source": "original-ai-draft"
+  },
+  {
+    "id": "he-work-08-target-5",
+    "language": "he",
+    "lemma": "להסיק",
+    "forms": [
+      "להסיק"
+    ],
+    "level": "vav",
+    "topic": "work",
+    "partOfSpeech": "other",
+    "definition": "להגיע למסקנה מתוך מידע, ראיות או שיקולים.",
+    "example": "קשה להסיק מסקנה ברורה ממקרה אחד.",
+    "source": "original-ai-draft"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "reviewedOn": "2026-11-08",
+  "status": "Source-informed reading practice, not a complete or certified ulpan course. Feature placement below is Ivrit editorial scaffolding, not a claim of universal first introduction.",
+  "sources": {
+    "rothberg": "https://overseas.huji.ac.il/academics/hebrew-and-other-languages/study-hebrew-language-at-the-hebrew-university-of-jerusalem/hebrew-levels/",
+    "milah": "https://www.milah.org/program?lang=he",
+    "la-inyan": "https://ulpan.com/course-descriptions/",
+    "hebrewerry-gimel": "https://hebrewerry.com/en/courses/121-level-gimel-words",
+    "koko-intermediate": "https://kokowords.com/en/hebrew-vocabulary/intermediate-words/",
+    "koko-advanced": "https://kokowords.com/en/hebrew-vocabulary/advanced-words/",
+    "koko-health": "https://kokowords.com/en/hebrew-vocabulary/doctor-words/",
+    "koko-housing": "https://kokowords.com/en/hebrew-vocabulary/renting-words/",
+    "koko-meetings": "https://kokowords.com/en/hebrew-vocabulary/meetings-words/"
+  },
+  "levels": {
+    "gimel": {
+      "sourceSummary": "Rothberg: transition toward unadapted texts, main syntactic structures, weak verbs. MILAH: longer texts, richer verb/syntax work and active discussion.",
+      "features": [
+        {"id":"purpose", "name":"Infinitives and purpose clauses", "story":"he-work-05", "evidence":"כדי שלא תצטרך לשאול"},
+        {"id":"embedded-question", "name":"Embedded questions and reported requests", "story":"he-daily-life-05", "evidence":"שאלה אם יוכל להגיע"},
+        {"id":"weak-verbs", "name":"Weak verbs in contextual tense use", "story":"he-travel-05", "evidence":"עלתה בחזרה"},
+        {"id":"past-habit", "name":"Past habitual היה + participle", "story":"he-sports-05", "evidence":"הייתה שוחה"},
+        {"id":"pronominal-prepositions", "name":"Inflected prepositions and pronoun reference", "story":"he-technology-05", "evidence":"התקשרה אליו"}
+      ],
+      "remainingPractice": ["Systematic weak-root families and tense contrasts", "Number/gender agreement beyond narrative examples", "Listening, spoken retelling and practical writing tasks"]
+    },
+    "dalet": {
+      "sourceSummary": "Rothberg: academic/media texts, practical writing, opinions and broader grammar. MILAH: complex journalistic/academic reading, daily and academic writing, current affairs.",
+      "features": [
+        {"id":"concession", "name":"Concession with אף על פי", "story":"he-daily-life-06", "evidence":"אף על פי שהייתה מאוכזבת"},
+        {"id":"passive", "name":"Nifal passive in procedures", "story":"he-judaism-06", "evidence":"הודעה נשלחה לתושבים"},
+        {"id":"passive-pual", "name":"Pual passive with an omitted agent", "story":"he-judaism-06", "evidence":"כלי העבודה סודרו בארגז"},
+        {"id":"passive-hufal", "name":"Hufal passive in official notices", "story":"he-travel-06", "evidence":"הוצב שילוט"},
+        {"id":"reported-proposition", "name":"Reported information and formal linking", "story":"he-travel-06", "evidence":"תחזית שלפיה"}
+      ],
+      "remainingPractice": ["Active/passive transformations across more roots", "Longer authentic reading and written summaries", "Contrast of construct state and של possessives"]
+    },
+    "hei": {
+      "sourceSummary": "Rothberg: specialized vocabulary, styles, persuasion/explanation, irregular forms. MILAH: exceptional verbs, economics/law/society, nuanced reasoned positions and literary/legal texts.",
+      "features": [
+        {"id":"concessive-balance", "name":"Balanced concession אמנם ... אך", "story":"he-daily-life-07", "evidence":"אמנם הופיע בו הסבר על זכאות"},
+        {"id":"condition-duration", "name":"Condition-duration clause כל עוד", "story":"he-daily-life-07", "evidence":"כל עוד לא ידע אילו מסמכים דרושים"},
+        {"id":"nominalization", "name":"Nominalization in administrative register", "story":"he-daily-life-07", "evidence":"לבין הגשת הבקשה עצמה"},
+        {"id":"epistemic", "name":"Possibility versus assertion", "story":"he-technology-07", "evidence":"ייתכן שקרא רק את הכותרת"},
+        {"id":"distinction", "name":"Explicit conceptual distinctions", "story":"he-judaism-07", "evidence":"הם עשו הבחנה בין העדפה אישית לבין תנאי"}
+      ],
+      "remainingPractice": ["Systematic exceptional-verb work", "Broader legal/economic lexical families", "Authentic editorials, literary ambiguity and productive persuasion"]
+    },
+    "vav": {
+      "sourceSummary": "MILAH: natural independent language use across genres, mastery of prepositions/connectors/verbs. Rothberg's still-accessible Vav page: collocations, semantic fields, academic/scientific texts; its current index lists only five levels.",
+      "features": [
+        {"id":"counterfactual", "name":"Counterfactual אילו ... היו", "story":"he-daily-life-08", "evidence":"אילו היו מודדים רק"},
+        {"id":"concessive-qualification", "name":"Concessive qualification", "story":"he-travel-08", "evidence":"חשוב ככל שיהיה"},
+        {"id":"inference-limits", "name":"Hedging causal claims", "story":"he-work-08", "evidence":"אין להסיק שהבונוס הוא הגורם היחיד"},
+        {"id":"collocations", "name":"Abstract collocations in natural context", "story":"he-relationships-08", "evidence":"לכבד את האוטונומיה שלה"},
+        {"id":"semantic-register", "name":"Register and semantic precision", "story":"he-technology-04", "evidence":"ההבדל בין ידיעה, השערה וזיכרון"}
+      ],
+      "remainingPractice": ["Poetry and literary prose, not only issue-based narratives", "Long-form authentic academic text and synthesis", "Unscripted listening, discussion, writing and cross-register reformulation"]
+    }
+  },
+  "sourceVocabularySamples": [
+    {"source":"hebrewerry-gimel", "sourceLabel":"Gimel (publisher label, not certification)", "terms":["אבידה","איבוד","אבזם","אבחון","איגוד","אד","התאדות","אדוק","מאוהב","לאהוד","אובדן","אודות","אווירון","איוולת"]},
+    {"source":"koko-intermediate", "sourceLabel":"Intermediate (not mapped to an ulpan letter)", "terms":["שיעול","הצטננות","סירופ","פטירה","אבל","משק בית","בורג","אטם","קבלה","חוב","רציף","נתיב","התמחות","שביתה","אשרה","כתב עת"]},
+    {"source":"koko-advanced", "sourceLabel":"Advanced (not mapped to Hei/Vav)", "terms":["להכחיש","להעז","לנוכח","לרסן","נזיפה","מבוכה","מעקה","מקדמה","סימנייה","נכס","חברת בת","חוק עזר","קלפי"]},
+    {"source":"koko-health", "sourceLabel":"Health situation", "terms":["מנוחה","בריאות","חום","חיסון","בדיקה","כאב","בית חולים","מטופל","חרדה","טיפות","ברך","גרון"]},
+    {"source":"koko-housing", "sourceLabel":"Housing situation", "terms":["לשכור","שכר דירה","פיקדון","חוזה שכירות","חתימה","שוכר","מפתח","חשבון חשמל","הודעה מוקדמת"]},
+    {"source":"koko-meetings", "sourceLabel":"Meetings situation", "terms":["ישיבה","סדר יום","להתחבר","מצגת","מסמך","מטרה","מועד","להאציל","משא ומתן","מעקב","דוח","פרוטוקול","אחריות","אישור","לוח זמנים"]}
+  ]
+}
